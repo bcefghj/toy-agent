@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+
+# 个人隐私文件（证件照等不上传）
+*.jpg
+*.jpeg
+*.png
+*.pdf
+
+# 编辑器
+.vscode/
+.idea/
+*.swp

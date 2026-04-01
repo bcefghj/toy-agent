@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AliGo 智能差旅助手</title>
+  <link rel="stylesheet" href="/static/css/style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+</head>
+<body>
+  <div id="app">
+    <!-- 顶部导航 -->
+    <header class="header">
+      <div class="header-left">
+        <div class="logo">
+          <span class="logo-icon">&#9992;</span>
+          <h1>AliGo <span class="subtitle">智能差旅助手</span></h1>
+        </div>
+      </div>
+      <div class="header-right">
+        <span class="badge">MiniMax M2.7</span>
+        <span class="badge badge-green">Multi-Agent</span>
+        <button class="btn-new" onclick="newSession()">+ 新对话</button>
+      </div>
+    </header>
+
+    <div class="main-container">
+      <!-- 左侧：智能体思考链 -->
+      <aside class="sidebar" id="sidebar">
+        <h3 class="sidebar-title">&#x1F9E0; 智能体协作链</h3>
+        <div id="agent-chain" class="agent-chain">
+          <div class="chain-placeholder">发送消息后，这里会实时展示各智能体的协作过程</div>
+        </div>
+        <div class="sidebar-footer">
+          <p class="tech-note">基于多智能体架构<br/>参考阿里商旅 AliGo 方案</p>
+        </div>
+      </aside>
+
+      <!-- 中间：聊天区域 -->
+      <section class="chat-section">
+        <div class="messages" id="messages">
+          <!-- 欢迎消息 -->
+          <div class="message assistant">
+            <div class="message-avatar">&#x1F916;</div>
+            <div class="message-body">
+              <div class="message-content">
+                <h3>你好！我是 AliGo 智能差旅助手</h3>
+                <p>我可以帮你：</p>
+                <ul>
+                  <li><strong>规划行程</strong> — 生成详细的旅行日程和推荐</li>
+                  <li><strong>分析预算</strong> — 费用分析和省钱建议</li>
+                  <li><strong>解答疑问</strong> — 目的地信息、天气、交通等</li>
+                  <li><strong>修改方案</strong> — 随时调整已有行程</li>
+                </ul>
+                <p>试试点击下面的示例开始体验：</p>
+              </div>
+              <div class="example-buttons">
+                <button class="example-btn" onclick="sendExample(this)">我想去三亚旅游，3天2晚，两个人，预算6000元</button>
+                <button class="example-btn" onclick="sendExample(this)">帮我规划一个成都5天美食之旅</button>
+                <button class="example-btn" onclick="sendExample(this)">北京出差3天，预算3000，住国贸附近</button>
+                <button class="example-btn" onclick="sendExample(this)">三亚有什么好玩的景点？</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 输入区域 -->
+        <div class="input-area">
+          <div class="input-wrapper">
+            <textarea
+              id="userInput"
+              placeholder="告诉我你的旅行计划... (Enter 发送, Shift+Enter 换行)"
+              rows="1"
+              onkeydown="handleKeyDown(event)"
+              oninput="autoResize(this)"
+            ></textarea>
+            <button class="send-btn" id="sendBtn" onclick="sendMessage()">
+              <span class="send-icon">&#x27A4;</span>
+            </button>
+          </div>
+          <p class="input-hint">Powered by MiniMax M2.7 &nbsp;|&nbsp; Multi-Agent Architecture</p>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <script src="/static/js/app.js"></script>
+</body>
+</html>
