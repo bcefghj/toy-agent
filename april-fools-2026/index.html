@@ -1,0 +1,1286 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+<title>🔮 AI量子运势大师 2026</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;700;900&display=swap');
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --primary: #6c5ce7;
+  --secondary: #00cec9;
+  --accent: #fd79a8;
+  --dark: #0a0a1a;
+  --glow: #a29bfe;
+}
+
+body {
+  font-family: 'Noto Sans SC', sans-serif;
+  background: var(--dark);
+  color: #fff;
+  min-height: 100vh;
+  overflow-x: hidden;
+  position: relative;
+}
+
+.stars {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.star {
+  position: absolute;
+  width: 2px; height: 2px;
+  background: #fff;
+  border-radius: 50%;
+  animation: twinkle var(--dur) ease-in-out infinite;
+}
+
+@keyframes twinkle {
+  0%, 100% { opacity: 0.2; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.5); }
+}
+
+.container {
+  position: relative;
+  z-index: 1;
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 20px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ==================== 入口页面 ==================== */
+#page-intro {
+  text-align: center;
+  animation: fadeInUp 1s ease;
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.logo-orb {
+  width: 120px; height: 120px;
+  margin: 0 auto 30px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, var(--secondary), var(--primary), #2d1b69);
+  box-shadow: 0 0 60px rgba(108,92,231,0.5), 0 0 120px rgba(0,206,201,0.2);
+  animation: float 3s ease-in-out infinite, pulse-glow 2s ease-in-out infinite;
+  position: relative;
+}
+
+.logo-orb::after {
+  content: '🔮';
+  font-size: 50px;
+  position: absolute;
+  top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-15px); }
+}
+
+@keyframes pulse-glow {
+  0%, 100% { box-shadow: 0 0 60px rgba(108,92,231,0.5); }
+  50% { box-shadow: 0 0 80px rgba(108,92,231,0.8), 0 0 120px rgba(0,206,201,0.4); }
+}
+
+h1 {
+  font-size: 28px;
+  font-weight: 900;
+  background: linear-gradient(135deg, var(--secondary), var(--glow), var(--accent));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: #888;
+  margin-bottom: 8px;
+  letter-spacing: 2px;
+}
+
+.tech-badges {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin: 20px 0;
+}
+
+.tech-badge {
+  padding: 4px 12px;
+  border: 1px solid rgba(108,92,231,0.3);
+  border-radius: 20px;
+  font-size: 11px;
+  color: var(--glow);
+  background: rgba(108,92,231,0.1);
+}
+
+.input-group {
+  width: 100%;
+  margin: 30px 0;
+  position: relative;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 16px 20px;
+  border: 2px solid rgba(108,92,231,0.3);
+  border-radius: 16px;
+  background: rgba(255,255,255,0.05);
+  color: #fff;
+  font-size: 18px;
+  font-family: inherit;
+  outline: none;
+  transition: all 0.3s;
+  text-align: center;
+}
+
+.input-group input::placeholder {
+  color: #555;
+}
+
+.input-group input:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 30px rgba(108,92,231,0.3);
+  background: rgba(255,255,255,0.08);
+}
+
+.btn-start {
+  width: 100%;
+  padding: 16px;
+  border: none;
+  border-radius: 16px;
+  font-size: 18px;
+  font-weight: 700;
+  font-family: inherit;
+  color: #fff;
+  background: linear-gradient(135deg, var(--primary), var(--accent));
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.2s, box-shadow 0.3s;
+}
+
+.btn-start:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 30px rgba(108,92,231,0.5);
+}
+
+.btn-start:active { transform: translateY(0); }
+
+.btn-start::before {
+  content: '';
+  position: absolute;
+  top: -50%; left: -50%;
+  width: 200%; height: 200%;
+  background: linear-gradient(45deg, transparent, rgba(255,255,255,0.1), transparent);
+  animation: shimmer 3s infinite;
+}
+
+@keyframes shimmer {
+  0% { transform: translateX(-100%) rotate(45deg); }
+  100% { transform: translateX(100%) rotate(45deg); }
+}
+
+.disclaimer {
+  margin-top: 20px;
+  font-size: 11px;
+  color: #444;
+  line-height: 1.6;
+}
+
+.user-count {
+  margin-top: 15px;
+  font-size: 12px;
+  color: #666;
+}
+
+.user-count span {
+  color: var(--secondary);
+  font-weight: 700;
+}
+
+/* ==================== 分析页面 ==================== */
+#page-analysis {
+  display: none;
+  text-align: center;
+  width: 100%;
+}
+
+.analysis-title {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 30px;
+  color: var(--glow);
+}
+
+.scan-area {
+  width: 200px; height: 200px;
+  margin: 0 auto 30px;
+  border-radius: 50%;
+  border: 2px solid rgba(108,92,231,0.3);
+  position: relative;
+  overflow: hidden;
+}
+
+.scan-line {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 4px;
+  background: linear-gradient(90deg, transparent, var(--secondary), transparent);
+  animation: scan 2s linear infinite;
+  box-shadow: 0 0 20px var(--secondary);
+}
+
+@keyframes scan {
+  0% { top: 0; }
+  100% { top: 100%; }
+}
+
+.scan-icon {
+  position: absolute;
+  top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 60px;
+  opacity: 0.6;
+}
+
+.scan-corners {
+  position: absolute;
+  top: 10%; left: 10%;
+  width: 80%; height: 80%;
+}
+
+.scan-corners::before, .scan-corners::after {
+  content: '';
+  position: absolute;
+  width: 20px; height: 20px;
+  border-color: var(--secondary);
+  border-style: solid;
+}
+
+.scan-corners::before {
+  top: 0; left: 0;
+  border-width: 2px 0 0 2px;
+}
+
+.scan-corners::after {
+  bottom: 0; right: 0;
+  border-width: 0 2px 2px 0;
+}
+
+.step-list {
+  text-align: left;
+  width: 100%;
+  max-width: 350px;
+  margin: 0 auto;
+}
+
+.step-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+  opacity: 0.3;
+  transition: opacity 0.5s;
+}
+
+.step-item.active {
+  opacity: 1;
+}
+
+.step-item.done {
+  opacity: 0.6;
+}
+
+.step-icon {
+  width: 36px; height: 36px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  background: rgba(108,92,231,0.15);
+  flex-shrink: 0;
+}
+
+.step-item.active .step-icon {
+  background: rgba(0,206,201,0.2);
+  animation: pulse 1s ease-in-out infinite;
+}
+
+.step-item.done .step-icon { background: rgba(0,206,201,0.1); }
+
+@keyframes pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+}
+
+.step-text {
+  flex: 1;
+}
+
+.step-text .step-name {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.step-text .step-detail {
+  font-size: 11px;
+  color: #888;
+  margin-top: 2px;
+}
+
+.step-status {
+  font-size: 12px;
+  color: var(--secondary);
+  min-width: 40px;
+  text-align: right;
+}
+
+.step-item.done .step-status { color: #4cd137; }
+
+.progress-bar {
+  width: 100%;
+  height: 4px;
+  background: rgba(255,255,255,0.1);
+  border-radius: 2px;
+  margin-top: 30px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, var(--primary), var(--secondary));
+  border-radius: 2px;
+  transition: width 0.5s ease;
+}
+
+.progress-percent {
+  margin-top: 8px;
+  font-size: 12px;
+  color: #888;
+}
+
+/* ==================== "假"错误页面 ==================== */
+#page-error {
+  display: none;
+  text-align: center;
+  width: 100%;
+  animation: shake 0.5s ease;
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  10%, 30%, 50%, 70%, 90% { transform: translateX(-5px); }
+  20%, 40%, 60%, 80% { transform: translateX(5px); }
+}
+
+.error-icon {
+  font-size: 80px;
+  margin-bottom: 20px;
+  animation: glitch 2s infinite;
+}
+
+@keyframes glitch {
+  0%, 95%, 100% { transform: translate(0); filter: none; }
+  96% { transform: translate(-3px, 2px); filter: hue-rotate(90deg); }
+  97% { transform: translate(3px, -2px); filter: hue-rotate(180deg); }
+  98% { transform: translate(-2px, -1px); filter: hue-rotate(270deg); }
+  99% { transform: translate(2px, 1px); filter: hue-rotate(360deg); }
+}
+
+.error-title {
+  font-size: 24px;
+  font-weight: 900;
+  color: #ff6b6b;
+  margin-bottom: 15px;
+}
+
+.error-msg {
+  font-size: 14px;
+  color: #888;
+  line-height: 1.8;
+  margin-bottom: 20px;
+}
+
+.error-code {
+  font-family: 'Courier New', monospace;
+  font-size: 12px;
+  color: #ff6b6b;
+  background: rgba(255,107,107,0.1);
+  padding: 15px;
+  border-radius: 10px;
+  text-align: left;
+  margin-bottom: 25px;
+  border: 1px solid rgba(255,107,107,0.2);
+  line-height: 1.8;
+  word-break: break-all;
+}
+
+/* ==================== 结果页面 ==================== */
+#page-result {
+  display: none;
+  text-align: center;
+  width: 100%;
+}
+
+.result-card {
+  background: linear-gradient(145deg, rgba(108,92,231,0.15), rgba(0,206,201,0.1));
+  border: 1px solid rgba(108,92,231,0.3);
+  border-radius: 24px;
+  padding: 30px 20px;
+  margin-bottom: 20px;
+  position: relative;
+  overflow: hidden;
+}
+
+.result-card::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: conic-gradient(from 0deg, transparent, rgba(108,92,231,0.1), transparent, rgba(0,206,201,0.1), transparent);
+  animation: rotate 6s linear infinite;
+}
+
+@keyframes rotate { 100% { transform: rotate(360deg); } }
+
+.result-card > * { position: relative; z-index: 1; }
+
+.result-emoji {
+  font-size: 80px;
+  margin-bottom: 15px;
+  animation: bounce 1s ease infinite;
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+.result-title {
+  font-size: 22px;
+  font-weight: 900;
+  margin-bottom: 15px;
+  background: linear-gradient(135deg, #ffeaa7, #fdcb6e, #f39c12);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.result-content {
+  font-size: 15px;
+  line-height: 2;
+  color: #ddd;
+}
+
+.result-content .highlight {
+  color: var(--secondary);
+  font-weight: 700;
+}
+
+.result-scores {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin: 20px 0;
+}
+
+.score-item {
+  background: rgba(255,255,255,0.05);
+  border-radius: 12px;
+  padding: 12px;
+}
+
+.score-label {
+  font-size: 12px;
+  color: #888;
+  margin-bottom: 4px;
+}
+
+.score-value {
+  font-size: 24px;
+  font-weight: 900;
+}
+
+.score-bar {
+  height: 4px;
+  background: rgba(255,255,255,0.1);
+  border-radius: 2px;
+  margin-top: 6px;
+  overflow: hidden;
+}
+
+.score-bar-fill {
+  height: 100%;
+  border-radius: 2px;
+  transition: width 1s ease;
+}
+
+.fool-reveal {
+  margin-top: 25px;
+  padding: 20px;
+  background: rgba(253,121,168,0.1);
+  border: 1px dashed var(--accent);
+  border-radius: 16px;
+  animation: fadeInUp 0.5s ease;
+}
+
+.fool-reveal .fool-text {
+  font-size: 32px;
+  font-weight: 900;
+  background: linear-gradient(135deg, var(--accent), #e17055, #fdcb6e);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 8px;
+}
+
+.fool-reveal .fool-sub {
+  font-size: 14px;
+  color: #aaa;
+}
+
+.fool-date {
+  font-size: 12px;
+  color: #666;
+  margin-top: 8px;
+}
+
+.share-section {
+  margin-top: 20px;
+}
+
+.btn-share {
+  padding: 14px 40px;
+  border: 2px solid var(--accent);
+  border-radius: 30px;
+  background: transparent;
+  color: var(--accent);
+  font-size: 16px;
+  font-weight: 700;
+  font-family: inherit;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.btn-share:hover {
+  background: var(--accent);
+  color: #fff;
+}
+
+.btn-restart {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 10px 30px;
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: 30px;
+  background: transparent;
+  color: #888;
+  font-size: 13px;
+  font-family: inherit;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.btn-restart:hover { border-color: #fff; color: #fff; }
+
+/* ==================== 全屏特效 ==================== */
+.confetti-canvas {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  pointer-events: none;
+  z-index: 100;
+}
+
+.glitch-overlay {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  z-index: 99;
+  pointer-events: none;
+  display: none;
+}
+
+.glitch-overlay.active {
+  display: block;
+  animation: glitchScreen 0.3s steps(2) 3;
+}
+
+@keyframes glitchScreen {
+  0% { background: rgba(255,0,0,0.1); }
+  25% { background: rgba(0,255,0,0.1); transform: translate(2px, -2px); }
+  50% { background: rgba(0,0,255,0.1); transform: translate(-2px, 2px); }
+  75% { background: rgba(255,0,255,0.1); transform: translate(1px, 1px); }
+  100% { background: transparent; transform: translate(0); }
+}
+
+.hidden { display: none !important; }
+
+/* ==================== 打字机效果 ==================== */
+.typewriter {
+  overflow: hidden;
+  white-space: nowrap;
+  border-right: 2px solid var(--secondary);
+  animation: blink 0.7s step-end infinite;
+  display: inline-block;
+}
+
+@keyframes blink {
+  0%, 100% { border-color: var(--secondary); }
+  50% { border-color: transparent; }
+}
+
+/* ==================== 音效提示 ==================== */
+.sound-hint {
+  position: fixed;
+  top: 15px;
+  right: 15px;
+  z-index: 50;
+  font-size: 24px;
+  cursor: pointer;
+  opacity: 0.5;
+  transition: opacity 0.3s;
+}
+
+.sound-hint:hover { opacity: 1; }
+
+/* ==================== 数据流背景 ==================== */
+.data-stream {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0;
+  transition: opacity 1s;
+}
+
+.data-stream.active { opacity: 0.15; }
+
+.data-column {
+  position: absolute;
+  top: -100%;
+  color: var(--secondary);
+  font-family: 'Courier New', monospace;
+  font-size: 14px;
+  line-height: 1.2;
+  animation: dataFall linear infinite;
+  white-space: nowrap;
+}
+
+@keyframes dataFall {
+  0% { top: -100%; }
+  100% { top: 100%; }
+}
+</style>
+</head>
+<body>
+
+<div class="stars" id="stars"></div>
+<div class="data-stream" id="dataStream"></div>
+<div class="glitch-overlay" id="glitchOverlay"></div>
+<canvas class="confetti-canvas" id="confettiCanvas"></canvas>
+
+<div class="sound-hint" id="soundToggle" title="音效">🔊</div>
+
+<div class="container">
+
+  <!-- ====== 入口页面 ====== -->
+  <div id="page-intro">
+    <div class="logo-orb"></div>
+    <h1>AI 量子运势大师</h1>
+    <div class="subtitle">QUANTUM FORTUNE TELLER v4.0.1</div>
+    <div class="tech-badges">
+      <span class="tech-badge">🧠 GPT-7 Turbo</span>
+      <span class="tech-badge">⚛️ 量子纠缠</span>
+      <span class="tech-badge">🧬 DNA解码</span>
+      <span class="tech-badge">🛸 外星算法</span>
+    </div>
+    <p style="color:#999;font-size:13px;margin:15px 0;line-height:1.8;">
+      融合<span style="color:var(--secondary)">量子计算</span>、<span style="color:var(--glow)">深度学习</span>与<span style="color:var(--accent)">玄学大数据</span><br>
+      为你精准预测2026年运势走向
+    </p>
+    <div class="input-group">
+      <input type="text" id="nameInput" placeholder="请输入你的名字" maxlength="20" autocomplete="off">
+    </div>
+    <button class="btn-start" id="btnStart" onclick="startAnalysis()">
+      ✨ 开始量子运势分析 ✨
+    </button>
+    <div class="disclaimer">
+      本系统已获得银河系运势协会认证 | 准确率 99.97%<br>
+      已有 <span style="color:var(--secondary)" id="userCountNum">2,847,391</span> 人完成测试
+    </div>
+  </div>
+
+  <!-- ====== 分析页面 ====== -->
+  <div id="page-analysis">
+    <div class="analysis-title">
+      正在为「<span id="analysisName"></span>」进行量子运势分析...
+    </div>
+    <div class="scan-area">
+      <div class="scan-line"></div>
+      <div class="scan-icon" id="scanIcon">🧬</div>
+      <div class="scan-corners"></div>
+    </div>
+    <div class="step-list" id="stepList">
+      <div class="step-item" data-step="0">
+        <div class="step-icon">🔐</div>
+        <div class="step-text">
+          <div class="step-name">身份量子加密</div>
+          <div class="step-detail">正在对姓名进行512位量子加密...</div>
+        </div>
+        <div class="step-status">等待</div>
+      </div>
+      <div class="step-item" data-step="1">
+        <div class="step-icon">🧬</div>
+        <div class="step-text">
+          <div class="step-name">DNA运势解码</div>
+          <div class="step-detail">通过姓名反推DNA序列中的运势基因...</div>
+        </div>
+        <div class="step-status">等待</div>
+      </div>
+      <div class="step-item" data-step="2">
+        <div class="step-icon">🌌</div>
+        <div class="step-text">
+          <div class="step-name">星际数据对齐</div>
+          <div class="step-detail">与仙女座星系数据库同步中...</div>
+        </div>
+        <div class="step-status">等待</div>
+      </div>
+      <div class="step-item" data-step="3">
+        <div class="step-icon">🤖</div>
+        <div class="step-text">
+          <div class="step-name">GPT-7 深度推演</div>
+          <div class="step-detail">动用1400亿参数进行运势推演...</div>
+        </div>
+        <div class="step-status">等待</div>
+      </div>
+      <div class="step-item" data-step="4">
+        <div class="step-icon">⚛️</div>
+        <div class="step-text">
+          <div class="step-name">量子纠缠验证</div>
+          <div class="step-detail">通过薛定谔的猫验证结果准确性...</div>
+        </div>
+        <div class="step-status">等待</div>
+      </div>
+      <div class="step-item" data-step="5">
+        <div class="step-icon">📊</div>
+        <div class="step-text">
+          <div class="step-name">生成运势报告</div>
+          <div class="step-detail">汇总多维数据生成最终报告...</div>
+        </div>
+        <div class="step-status">等待</div>
+      </div>
+    </div>
+    <div class="progress-bar">
+      <div class="progress-fill" id="progressFill"></div>
+    </div>
+    <div class="progress-percent" id="progressPercent">0%</div>
+  </div>
+
+  <!-- ====== 假错误页面 ====== -->
+  <div id="page-error">
+    <div class="error-icon">⚠️</div>
+    <div class="error-title">系统严重错误</div>
+    <div class="error-msg">
+      量子运势引擎在分析过程中检测到异常...<br>
+      您的运势数据可能导致了时空裂缝！
+    </div>
+    <div class="error-code" id="errorCode">
+      [FATAL] QuantumEngine::analyze() - 运势溢出<br>
+      [ERROR] 0x00000041 APRIL_FOOLS_OVERFLOW<br>
+      [WARN] 时空连续性已被破坏<br>
+      [INFO] 正在尝试修复现实...<br>
+      [DEBUG] 薛定谔的猫表示：喵？<br>
+      <span id="errorExtra"></span>
+    </div>
+    <div style="color:#888;font-size:13px;">正在紧急修复中，请稍候...</div>
+    <div style="margin-top:15px;">
+      <div class="progress-bar">
+        <div class="progress-fill" id="errorProgressFill" style="width:0%"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ====== 结果页面 ====== -->
+  <div id="page-result">
+    <div class="result-card">
+      <div class="result-emoji" id="resultEmoji">🎉</div>
+      <div class="result-title" id="resultTitle"></div>
+      <div class="result-content" id="resultContent"></div>
+      <div class="result-scores" id="resultScores"></div>
+    </div>
+    <div class="fool-reveal" id="foolReveal">
+      <div class="fool-text">🃏 愚人节快乐！</div>
+      <div class="fool-sub">哈哈，被骗到了吧？你的运势其实超级好！</div>
+      <div class="fool-date">2026年4月1日 · AI量子运势大师纯属虚构</div>
+      <div style="margin-top:12px;font-size:12px;color:#888;">
+        不过说真的，今天是你最棒的一天 ❤️
+      </div>
+    </div>
+    <div class="share-section">
+      <button class="btn-share" onclick="shareResult()">📱 把好友也骗进来</button>
+      <br>
+      <button class="btn-restart" onclick="restart()">🔄 再整一个朋友</button>
+    </div>
+  </div>
+
+</div>
+
+<script>
+const AudioCtx = window.AudioContext || window.webkitAudioContext;
+let audioCtx;
+let soundEnabled = true;
+
+function playTone(freq, duration, type = 'sine', volume = 0.15) {
+  if (!soundEnabled) return;
+  try {
+    if (!audioCtx) audioCtx = new AudioCtx();
+    const osc = audioCtx.createOscillator();
+    const gain = audioCtx.createGain();
+    osc.type = type;
+    osc.frequency.value = freq;
+    gain.gain.setValueAtTime(volume, audioCtx.currentTime);
+    gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + duration);
+    osc.connect(gain);
+    gain.connect(audioCtx.destination);
+    osc.start();
+    osc.stop(audioCtx.currentTime + duration);
+  } catch(e) {}
+}
+
+function playSuccess() {
+  playTone(523, 0.15); setTimeout(() => playTone(659, 0.15), 100);
+  setTimeout(() => playTone(784, 0.2), 200);
+}
+
+function playError() {
+  playTone(200, 0.3, 'sawtooth', 0.1);
+  setTimeout(() => playTone(150, 0.4, 'sawtooth', 0.1), 200);
+}
+
+function playClick() { playTone(800, 0.05, 'square', 0.08); }
+
+function playReveal() {
+  [523,587,659,698,784,880,988,1047].forEach((f,i) => {
+    setTimeout(() => playTone(f, 0.15, 'sine', 0.12), i * 80);
+  });
+}
+
+document.getElementById('soundToggle').onclick = () => {
+  soundEnabled = !soundEnabled;
+  document.getElementById('soundToggle').textContent = soundEnabled ? '🔊' : '🔇';
+};
+
+// 星空背景
+(function createStars() {
+  const container = document.getElementById('stars');
+  for (let i = 0; i < 100; i++) {
+    const star = document.createElement('div');
+    star.className = 'star';
+    star.style.left = Math.random() * 100 + '%';
+    star.style.top = Math.random() * 100 + '%';
+    star.style.setProperty('--dur', (2 + Math.random() * 4) + 's');
+    star.style.animationDelay = Math.random() * 4 + 's';
+    container.appendChild(star);
+  }
+})();
+
+// 数据流效果
+function createDataStream() {
+  const container = document.getElementById('dataStream');
+  container.innerHTML = '';
+  const chars = '01アイウエオ命运量子纠缠∞≈∑∂∇αβγδ';
+  for (let i = 0; i < 15; i++) {
+    const col = document.createElement('div');
+    col.className = 'data-column';
+    col.style.left = (Math.random() * 100) + '%';
+    col.style.animationDuration = (5 + Math.random() * 10) + 's';
+    col.style.animationDelay = Math.random() * 5 + 's';
+    let text = '';
+    for (let j = 0; j < 50; j++) {
+      text += chars[Math.floor(Math.random() * chars.length)] + '\n';
+    }
+    col.textContent = text;
+    container.appendChild(col);
+  }
+}
+
+// 用户计数动画
+(function animateCount() {
+  const el = document.getElementById('userCountNum');
+  let n = 2847391;
+  setInterval(() => {
+    n += Math.floor(Math.random() * 5) + 1;
+    el.textContent = n.toLocaleString();
+  }, 3000);
+})();
+
+const scanIcons = ['🧬', '👁️', '🧠', '🌌', '⚛️', '📊'];
+const stepDurations = [1800, 2200, 2500, 2800, 2000, 1500];
+
+let userName = '';
+
+function startAnalysis() {
+  const input = document.getElementById('nameInput');
+  userName = input.value.trim();
+  if (!userName) {
+    input.style.borderColor = '#ff6b6b';
+    input.placeholder = '请先输入名字呀~';
+    playTone(200, 0.2, 'square', 0.1);
+    setTimeout(() => {
+      input.style.borderColor = 'rgba(108,92,231,0.3)';
+      input.placeholder = '请输入你的名字';
+    }, 1500);
+    return;
+  }
+
+  playClick();
+
+  document.getElementById('page-intro').style.display = 'none';
+  document.getElementById('page-analysis').style.display = 'block';
+  document.getElementById('analysisName').textContent = userName;
+
+  createDataStream();
+  document.getElementById('dataStream').classList.add('active');
+
+  runSteps();
+}
+
+async function runSteps() {
+  const steps = document.querySelectorAll('.step-item');
+  const progressFill = document.getElementById('progressFill');
+  const progressPercent = document.getElementById('progressPercent');
+  const scanIcon = document.getElementById('scanIcon');
+
+  for (let i = 0; i < steps.length; i++) {
+    steps[i].classList.add('active');
+    steps[i].querySelector('.step-status').textContent = '分析中';
+    scanIcon.textContent = scanIcons[i];
+
+    playTone(400 + i * 100, 0.1);
+
+    const duration = stepDurations[i];
+    const startPercent = (i / steps.length) * 100;
+    const endPercent = ((i + 1) / steps.length) * 100;
+
+    await animateProgress(progressFill, progressPercent, startPercent, endPercent, duration);
+
+    steps[i].classList.remove('active');
+    steps[i].classList.add('done');
+    steps[i].querySelector('.step-status').textContent = '✓ 完成';
+    playSuccess();
+
+    await sleep(300);
+  }
+
+  await sleep(500);
+  showError();
+}
+
+function animateProgress(fill, label, from, to, duration) {
+  return new Promise(resolve => {
+    const start = performance.now();
+    function frame(now) {
+      const elapsed = now - start;
+      const progress = Math.min(elapsed / duration, 1);
+      const eased = 1 - Math.pow(1 - progress, 3);
+      const current = from + (to - from) * eased;
+      fill.style.width = current + '%';
+      label.textContent = Math.round(current) + '%';
+      if (progress < 1) requestAnimationFrame(frame);
+      else resolve();
+    }
+    requestAnimationFrame(frame);
+  });
+}
+
+function sleep(ms) { return new Promise(r => setTimeout(r, ms)); }
+
+async function showError() {
+  playError();
+
+  const glitch = document.getElementById('glitchOverlay');
+  glitch.classList.add('active');
+  setTimeout(() => glitch.classList.remove('active'), 1000);
+
+  document.getElementById('dataStream').classList.remove('active');
+
+  document.getElementById('page-analysis').style.display = 'none';
+  document.getElementById('page-error').style.display = 'block';
+
+  document.getElementById('errorExtra').innerHTML =
+    `[CRITICAL] 用户「${userName}」的运势值超出了int64范围<br>` +
+    `[PANIC] 好运过多，系统无法承载！`;
+
+  const errorFill = document.getElementById('errorProgressFill');
+  for (let i = 0; i <= 100; i++) {
+    errorFill.style.width = i + '%';
+    if (i === 42) {
+      await sleep(800);
+      playTone(300, 0.1, 'sawtooth', 0.1);
+    }
+    if (i === 78) {
+      await sleep(600);
+      playTone(250, 0.1, 'sawtooth', 0.1);
+    }
+    await sleep(30);
+  }
+
+  await sleep(800);
+  showResult();
+}
+
+function showResult() {
+  playReveal();
+
+  const glitch = document.getElementById('glitchOverlay');
+  glitch.classList.add('active');
+  setTimeout(() => glitch.classList.remove('active'), 800);
+
+  document.getElementById('page-error').style.display = 'none';
+  document.getElementById('page-result').style.display = 'block';
+  document.getElementById('page-result').style.animation = 'fadeInUp 0.8s ease';
+
+  const funnyResults = [
+    {
+      emoji: '🦄',
+      title: '传说级·万中无一の运势',
+      content: `恭喜「<span class="highlight">${userName}</span>」！<br>
+        AI分析发现你的运势已经<span class="highlight">突破了系统上限</span>！<br><br>
+        你的好运值高达 <span class="highlight">999,999,999</span>，<br>
+        直接导致我们的量子服务器原地升天 🚀<br><br>
+        建议：今天出门记得带个袋子<br>
+        因为钱可能会从天上掉下来 💰`,
+      scores: [
+        { label: '财运', value: '∞', color: '#ffd32a', percent: 100 },
+        { label: '桃花运', value: 'MAX', color: '#ff6b81', percent: 100 },
+        { label: '事业运', value: '爆表', color: '#7bed9f', percent: 100 },
+        { label: '欧气值', value: '溢出', color: '#70a1ff', percent: 100 },
+      ]
+    },
+    {
+      emoji: '👑',
+      title: '帝王级·紫微星下凡の运势',
+      content: `「<span class="highlight">${userName}</span>」你也太强了吧！<br>
+        系统检测到你就是传说中的<span class="highlight">锦鲤本鲤</span>！<br><br>
+        你的运势强到让AI产生了自我怀疑 🤔<br>
+        量子纠缠直接被你的气场干扰了<br><br>
+        温馨提示：请把这条消息转发给3个朋友<br>
+        不然好运太多你自己兜不住 😏`,
+      scores: [
+        { label: '锦鲤指数', value: '💯', color: '#ffd32a', percent: 100 },
+        { label: '被嫉妒值', value: '危险', color: '#ff6b81', percent: 95 },
+        { label: '变富速度', value: '光速', color: '#7bed9f', percent: 100 },
+        { label: '今日宜', value: '躺赢', color: '#70a1ff', percent: 100 },
+      ]
+    },
+    {
+      emoji: '🐉',
+      title: '神话级·龙年传承の运势',
+      content: `「<span class="highlight">${userName}</span>」你是被选中的人！<br>
+        外星算法判定你拥有<span class="highlight">全宇宙最强运势</span>！<br><br>
+        仙女座数据库为你点赞 👍<br>
+        薛定谔的猫看到你的运势直接活了 🐱<br><br>
+        友情提醒：你今天买彩票中奖概率<br>
+        大约是<span class="highlight">100%</span>（数据仅供娱乐）`,
+      scores: [
+        { label: '幸运值', value: '⭐⭐⭐', color: '#ffd32a', percent: 100 },
+        { label: '开心指数', value: '200%', color: '#ff6b81', percent: 100 },
+        { label: '减肥成功率', value: '0%', color: '#7bed9f', percent: 5 },
+        { label: '脱单概率', value: '看脸', color: '#70a1ff', percent: 50 },
+      ]
+    }
+  ];
+
+  const result = funnyResults[Math.floor(Math.random() * funnyResults.length)];
+
+  document.getElementById('resultEmoji').textContent = result.emoji;
+  document.getElementById('resultTitle').textContent = result.title;
+  document.getElementById('resultContent').innerHTML = result.content;
+
+  const scoresContainer = document.getElementById('resultScores');
+  scoresContainer.innerHTML = result.scores.map(s => `
+    <div class="score-item">
+      <div class="score-label">${s.label}</div>
+      <div class="score-value" style="color:${s.color}">${s.value}</div>
+      <div class="score-bar">
+        <div class="score-bar-fill" style="background:${s.color};width:0%"></div>
+      </div>
+    </div>
+  `).join('');
+
+  setTimeout(() => {
+    scoresContainer.querySelectorAll('.score-bar-fill').forEach((bar, i) => {
+      bar.style.width = result.scores[i].percent + '%';
+    });
+  }, 300);
+
+  launchConfetti();
+}
+
+// 五彩纸屑
+function launchConfetti() {
+  const canvas = document.getElementById('confettiCanvas');
+  const ctx = canvas.getContext('2d');
+  canvas.width = window.innerWidth;
+  canvas.height = window.innerHeight;
+
+  const pieces = [];
+  const colors = ['#ff6b6b','#feca57','#48dbfb','#ff9ff3','#54a0ff','#5f27cd','#01a3a4','#ff6348','#2ed573','#ffa502'];
+  const shapes = ['rect', 'circle', 'triangle'];
+
+  for (let i = 0; i < 200; i++) {
+    pieces.push({
+      x: Math.random() * canvas.width,
+      y: -20 - Math.random() * canvas.height,
+      w: 6 + Math.random() * 8,
+      h: 4 + Math.random() * 6,
+      color: colors[Math.floor(Math.random() * colors.length)],
+      shape: shapes[Math.floor(Math.random() * shapes.length)],
+      vx: (Math.random() - 0.5) * 4,
+      vy: 2 + Math.random() * 4,
+      rotation: Math.random() * 360,
+      rotSpeed: (Math.random() - 0.5) * 10,
+      opacity: 1,
+      gravity: 0.05 + Math.random() * 0.05,
+      wobble: Math.random() * 10,
+      wobbleSpeed: 0.05 + Math.random() * 0.1,
+    });
+  }
+
+  let frame = 0;
+  function animate() {
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    frame++;
+
+    let alive = false;
+    pieces.forEach(p => {
+      if (p.opacity <= 0) return;
+      alive = true;
+
+      p.x += p.vx + Math.sin(p.wobble) * 0.5;
+      p.wobble += p.wobbleSpeed;
+      p.vy += p.gravity;
+      p.y += p.vy;
+      p.rotation += p.rotSpeed;
+
+      if (p.y > canvas.height + 20) {
+        p.opacity -= 0.02;
+      }
+
+      ctx.save();
+      ctx.translate(p.x, p.y);
+      ctx.rotate(p.rotation * Math.PI / 180);
+      ctx.globalAlpha = Math.max(0, p.opacity);
+      ctx.fillStyle = p.color;
+
+      if (p.shape === 'rect') {
+        ctx.fillRect(-p.w/2, -p.h/2, p.w, p.h);
+      } else if (p.shape === 'circle') {
+        ctx.beginPath();
+        ctx.arc(0, 0, p.w/2, 0, Math.PI * 2);
+        ctx.fill();
+      } else {
+        ctx.beginPath();
+        ctx.moveTo(0, -p.h/2);
+        ctx.lineTo(p.w/2, p.h/2);
+        ctx.lineTo(-p.w/2, p.h/2);
+        ctx.closePath();
+        ctx.fill();
+      }
+
+      ctx.restore();
+    });
+
+    if (alive || frame < 300) {
+      requestAnimationFrame(animate);
+    }
+  }
+
+  animate();
+
+  // 额外的一波纸屑
+  setTimeout(() => {
+    for (let i = 0; i < 100; i++) {
+      pieces.push({
+        x: Math.random() * canvas.width,
+        y: -20 - Math.random() * 200,
+        w: 6 + Math.random() * 8,
+        h: 4 + Math.random() * 6,
+        color: colors[Math.floor(Math.random() * colors.length)],
+        shape: shapes[Math.floor(Math.random() * shapes.length)],
+        vx: (Math.random() - 0.5) * 6,
+        vy: 1 + Math.random() * 3,
+        rotation: Math.random() * 360,
+        rotSpeed: (Math.random() - 0.5) * 12,
+        opacity: 1,
+        gravity: 0.03 + Math.random() * 0.04,
+        wobble: Math.random() * 10,
+        wobbleSpeed: 0.05 + Math.random() * 0.1,
+      });
+    }
+  }, 1500);
+}
+
+function shareResult() {
+  const text = `🔮 AI量子运势大师说我是「${document.getElementById('resultTitle').textContent}」！你也来测测？\n\n愚人节快乐 🃏✨`;
+
+  if (navigator.share) {
+    navigator.share({ title: 'AI量子运势大师', text: text, url: location.href }).catch(() => {});
+  } else if (navigator.clipboard) {
+    navigator.clipboard.writeText(text + '\n' + location.href).then(() => {
+      const btn = document.querySelector('.btn-share');
+      btn.textContent = '✅ 已复制到剪贴板！';
+      setTimeout(() => { btn.textContent = '📱 把好友也骗进来'; }, 2000);
+    });
+  }
+}
+
+function restart() {
+  document.getElementById('page-result').style.display = 'none';
+  document.getElementById('page-intro').style.display = 'block';
+  document.getElementById('page-intro').style.animation = 'fadeInUp 0.5s ease';
+  document.getElementById('nameInput').value = '';
+
+  const ctx = document.getElementById('confettiCanvas').getContext('2d');
+  ctx.clearRect(0, 0, ctx.canvas.width, ctx.canvas.height);
+}
+
+document.getElementById('nameInput').addEventListener('keydown', e => {
+  if (e.key === 'Enter') startAnalysis();
+});
+
+window.addEventListener('resize', () => {
+  const c = document.getElementById('confettiCanvas');
+  c.width = window.innerWidth;
+  c.height = window.innerHeight;
+});
+</script>
+</body>
+</html>

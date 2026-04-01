@@ -1,0 +1,2314 @@
+
+🃏🃏🃏🃏🃏🃏🃏🃏🃏🃏🃏🃏🃏🃏🃏🃏🃏🃏🃏🃏🃏🃏🃏🃏🃏🃏🃏🃏🃏🃏🃏🃏🃏🃏🃏
+  TEXAS HOLD'EM AI AGENT - BATTLE DEMO
+  德州扑克AI智能体 - 对战演示
+🃏🃏🃏🃏🃏🃏🃏🃏🃏🃏🃏🃏🃏🃏🃏🃏🃏🃏🃏🃏🃏🃏🃏🃏🃏🃏🃏🃏🃏🃏🃏🃏🃏🃏🃏
+
+======================================================================
+  DEMO 1: Heads-Up Match (1v1)
+  Adaptive AI vs Monte Carlo AI
+======================================================================
+
+============================================================
+Hand #1
+============================================================
+MonteCarlo-AI posts SB: 50
+Adaptive-AI posts BB: 100
+Adaptive-AI dealt: 2♦ 6♠
+MonteCarlo-AI dealt: 4♦ J♣
+Adaptive-AI: CHECK
+MonteCarlo-AI: CALL 50
+
+--- Flop: 9♠ 3♣ 2♣ ---
+Adaptive-AI: CHECK
+MonteCarlo-AI: CHECK
+
+--- Turn: 5♣ ---
+Adaptive-AI: CHECK
+MonteCarlo-AI: CHECK
+
+--- River: 9♥ ---
+Adaptive-AI: CHECK
+MonteCarlo-AI: CHECK
+
+========================================
+SHOWDOWN
+========================================
+Community: 9♠ 3♣ 2♣ 5♣ 9♥
+Adaptive-AI: 2♦ 6♠ -> 两对 (Two Pair)
+MonteCarlo-AI: 4♦ J♣ -> 一对 (One Pair)
+
+>>> Adaptive-AI wins 200 with 两对 (Two Pair) <<<
+
+Chips: {'Adaptive-AI': 10100, 'MonteCarlo-AI': 9900}
+
+
+============================================================
+Hand #2
+============================================================
+Adaptive-AI posts SB: 50
+MonteCarlo-AI posts BB: 100
+Adaptive-AI dealt: 2♥ 9♣
+MonteCarlo-AI dealt: 6♠ K♣
+Adaptive-AI: FOLD
+
+========================================
+SHOWDOWN
+========================================
+Community: 
+
+MonteCarlo-AI wins 150 (others folded)
+
+Chips: {'Adaptive-AI': 10050, 'MonteCarlo-AI': 9950}
+
+
+============================================================
+Hand #3
+============================================================
+Adaptive-AI posts SB: 50
+MonteCarlo-AI posts BB: 100
+Adaptive-AI dealt: K♠ 4♥
+MonteCarlo-AI dealt: 7♣ 2♦
+Adaptive-AI: CALL 50
+MonteCarlo-AI: BET to 180
+Adaptive-AI: CALL 80
+MonteCarlo-AI: CHECK
+
+--- Flop: K♦ J♦ 5♠ ---
+Adaptive-AI: BET to 316
+Adaptive-AI: CHECK
+MonteCarlo-AI: FOLD
+
+========================================
+SHOWDOWN
+========================================
+Community: K♦ J♦ 5♠
+
+Adaptive-AI wins 676 (others folded)
+
+Chips: {'Adaptive-AI': 10230, 'MonteCarlo-AI': 9770}
+
+
+============================================================
+Hand #4
+============================================================
+Adaptive-AI posts SB: 50
+MonteCarlo-AI posts BB: 100
+Adaptive-AI dealt: 6♥ 5♥
+MonteCarlo-AI dealt: 4♠ J♦
+Adaptive-AI: CALL 50
+MonteCarlo-AI: CHECK
+
+--- Flop: A♣ 3♥ 9♦ ---
+Adaptive-AI: CHECK
+MonteCarlo-AI: BET to 100
+Adaptive-AI: FOLD
+
+========================================
+SHOWDOWN
+========================================
+Community: A♣ 3♥ 9♦
+
+MonteCarlo-AI wins 300 (others folded)
+
+Chips: {'Adaptive-AI': 10130, 'MonteCarlo-AI': 9870}
+
+
+============================================================
+Hand #5
+============================================================
+Adaptive-AI posts SB: 50
+MonteCarlo-AI posts BB: 100
+Adaptive-AI dealt: 9♥ Q♣
+MonteCarlo-AI dealt: 3♠ 8♦
+Adaptive-AI: CALL 50
+MonteCarlo-AI: CHECK
+
+--- Flop: J♣ 9♦ 4♠ ---
+Adaptive-AI: BET to 132
+Adaptive-AI: CHECK
+MonteCarlo-AI: FOLD
+
+========================================
+SHOWDOWN
+========================================
+Community: J♣ 9♦ 4♠
+
+Adaptive-AI wins 332 (others folded)
+
+Chips: {'Adaptive-AI': 10230, 'MonteCarlo-AI': 9770}
+
+
+============================================================
+Hand #6
+============================================================
+Adaptive-AI posts SB: 50
+MonteCarlo-AI posts BB: 100
+Adaptive-AI dealt: 5♠ 7♠
+MonteCarlo-AI dealt: 2♠ 4♠
+Adaptive-AI: CALL 50
+MonteCarlo-AI: CHECK
+
+--- Flop: J♦ 6♦ 8♦ ---
+Adaptive-AI: CHECK
+MonteCarlo-AI: BET to 100
+Adaptive-AI: FOLD
+
+========================================
+SHOWDOWN
+========================================
+Community: J♦ 6♦ 8♦
+
+MonteCarlo-AI wins 300 (others folded)
+
+Chips: {'Adaptive-AI': 10130, 'MonteCarlo-AI': 9870}
+
+
+============================================================
+Hand #7
+============================================================
+Adaptive-AI posts SB: 50
+MonteCarlo-AI posts BB: 100
+Adaptive-AI dealt: J♠ Q♠
+MonteCarlo-AI dealt: A♦ K♦
+Adaptive-AI: CALL 50
+MonteCarlo-AI: BET to 200
+Adaptive-AI: CALL 100
+MonteCarlo-AI: BET to 400
+Adaptive-AI: CALL 200
+MonteCarlo-AI: BET to 800
+Adaptive-AI: RAISE to 1436
+Adaptive-AI: CHECK
+MonteCarlo-AI: CALL 636
+
+--- Flop: A♣ 6♥ 8♠ ---
+Adaptive-AI: BET to 1217
+Adaptive-AI: CHECK
+MonteCarlo-AI: RAISE to 4488
+Adaptive-AI: CALL 3271
+MonteCarlo-AI: CHECK
+
+--- Turn: A♠ ---
+Adaptive-AI: CHECK
+MonteCarlo-AI: CHECK
+
+--- River: 7♥ ---
+Adaptive-AI: CHECK
+MonteCarlo-AI: CHECK
+
+========================================
+SHOWDOWN
+========================================
+Community: A♣ 6♥ 8♠ A♠ 7♥
+Adaptive-AI: J♠ Q♠ -> 一对 (One Pair)
+MonteCarlo-AI: A♦ K♦ -> 三条 (Three of a Kind)
+
+>>> MonteCarlo-AI wins 11848 with 三条 (Three of a Kind) <<<
+
+Chips: {'Adaptive-AI': 4206, 'MonteCarlo-AI': 15794}
+
+
+============================================================
+Hand #8
+============================================================
+MonteCarlo-AI posts SB: 50
+Adaptive-AI posts BB: 100
+Adaptive-AI dealt: 6♣ 7♥
+MonteCarlo-AI dealt: 3♦ A♣
+Adaptive-AI: CHECK
+MonteCarlo-AI: RAISE to 175
+Adaptive-AI: CALL 75
+MonteCarlo-AI: CHECK
+
+--- Flop: 3♣ A♥ 5♦ ---
+Adaptive-AI: CHECK
+MonteCarlo-AI: CHECK
+
+--- Turn: 9♦ ---
+Adaptive-AI: CHECK
+MonteCarlo-AI: CHECK
+
+--- River: 7♦ ---
+Adaptive-AI: CHECK
+MonteCarlo-AI: CHECK
+
+========================================
+SHOWDOWN
+========================================
+Community: 3♣ A♥ 5♦ 9♦ 7♦
+Adaptive-AI: 6♣ 7♥ -> 一对 (One Pair)
+MonteCarlo-AI: 3♦ A♣ -> 两对 (Two Pair)
+
+>>> MonteCarlo-AI wins 350 with 两对 (Two Pair) <<<
+
+Chips: {'Adaptive-AI': 4031, 'MonteCarlo-AI': 15969}
+
+
+============================================================
+Hand #9
+============================================================
+Adaptive-AI posts SB: 50
+MonteCarlo-AI posts BB: 100
+Adaptive-AI dealt: 7♥ 5♥
+MonteCarlo-AI dealt: 2♠ 6♠
+Adaptive-AI: CALL 50
+MonteCarlo-AI: CHECK
+
+--- Flop: 9♥ 4♦ Q♦ ---
+Adaptive-AI: CHECK
+MonteCarlo-AI: CHECK
+
+--- Turn: 3♦ ---
+Adaptive-AI: BET to 101
+Adaptive-AI: CHECK
+MonteCarlo-AI: FOLD
+
+========================================
+SHOWDOWN
+========================================
+Community: 9♥ 4♦ Q♦ 3♦
+
+Adaptive-AI wins 301 (others folded)
+
+Chips: {'Adaptive-AI': 4131, 'MonteCarlo-AI': 15869}
+
+
+============================================================
+Hand #10
+============================================================
+Adaptive-AI posts SB: 50
+MonteCarlo-AI posts BB: 100
+Adaptive-AI dealt: 3♣ 9♠
+MonteCarlo-AI dealt: 7♠ 7♥
+Adaptive-AI: CALL 50
+MonteCarlo-AI: CHECK
+
+--- Flop: J♠ 6♣ K♥ ---
+Adaptive-AI: CHECK
+MonteCarlo-AI: BET to 100
+Adaptive-AI: FOLD
+
+========================================
+SHOWDOWN
+========================================
+Community: J♠ 6♣ K♥
+
+MonteCarlo-AI wins 300 (others folded)
+
+Chips: {'Adaptive-AI': 4031, 'MonteCarlo-AI': 15969}
+
+
+============================================================
+Hand #11
+============================================================
+Adaptive-AI posts SB: 50
+MonteCarlo-AI posts BB: 100
+Adaptive-AI dealt: J♦ 3♣
+MonteCarlo-AI dealt: 2♠ 5♠
+Adaptive-AI: CALL 50
+MonteCarlo-AI: CHECK
+
+--- Flop: A♠ 4♣ 9♦ ---
+Adaptive-AI: CHECK
+MonteCarlo-AI: BET to 80
+Adaptive-AI: FOLD
+
+========================================
+SHOWDOWN
+========================================
+Community: A♠ 4♣ 9♦
+
+MonteCarlo-AI wins 280 (others folded)
+
+Chips: {'Adaptive-AI': 3931, 'MonteCarlo-AI': 16069}
+
+
+============================================================
+Hand #12
+============================================================
+Adaptive-AI posts SB: 50
+MonteCarlo-AI posts BB: 100
+Adaptive-AI dealt: 6♦ Q♣
+MonteCarlo-AI dealt: 4♣ K♠
+Adaptive-AI: CALL 50
+MonteCarlo-AI: CHECK
+
+--- Flop: 3♣ T♠ 8♦ ---
+Adaptive-AI: CHECK
+MonteCarlo-AI: BET to 80
+Adaptive-AI: FOLD
+
+========================================
+SHOWDOWN
+========================================
+Community: 3♣ T♠ 8♦
+
+MonteCarlo-AI wins 280 (others folded)
+
+Chips: {'Adaptive-AI': 3831, 'MonteCarlo-AI': 16169}
+
+
+============================================================
+Hand #13
+============================================================
+Adaptive-AI posts SB: 50
+MonteCarlo-AI posts BB: 100
+Adaptive-AI dealt: 8♣ 7♠
+MonteCarlo-AI dealt: T♥ J♦
+Adaptive-AI: CALL 50
+MonteCarlo-AI: CHECK
+
+--- Flop: A♣ 9♠ 6♥ ---
+Adaptive-AI: CHECK
+MonteCarlo-AI: CHECK
+
+--- Turn: 3♦ ---
+Adaptive-AI: CHECK
+MonteCarlo-AI: BET to 100
+Adaptive-AI: FOLD
+
+========================================
+SHOWDOWN
+========================================
+Community: A♣ 9♠ 6♥ 3♦
+
+MonteCarlo-AI wins 300 (others folded)
+
+Chips: {'Adaptive-AI': 3731, 'MonteCarlo-AI': 16269}
+
+
+============================================================
+Hand #14
+============================================================
+Adaptive-AI posts SB: 50
+MonteCarlo-AI posts BB: 100
+Adaptive-AI dealt: 9♥ J♣
+MonteCarlo-AI dealt: 5♥ T♣
+Adaptive-AI: CALL 50
+MonteCarlo-AI: CHECK
+
+--- Flop: 4♥ 2♥ 4♠ ---
+Adaptive-AI: CHECK
+MonteCarlo-AI: CHECK
+
+--- Turn: 7♣ ---
+Adaptive-AI: CHECK
+MonteCarlo-AI: CHECK
+
+--- River: K♠ ---
+Adaptive-AI: CHECK
+MonteCarlo-AI: CHECK
+
+========================================
+SHOWDOWN
+========================================
+Community: 4♥ 2♥ 4♠ 7♣ K♠
+Adaptive-AI: 9♥ J♣ -> 一对 (One Pair)
+MonteCarlo-AI: 5♥ T♣ -> 一对 (One Pair)
+
+>>> Adaptive-AI wins 200 with 一对 (One Pair) <<<
+
+Chips: {'Adaptive-AI': 3831, 'MonteCarlo-AI': 16169}
+
+
+============================================================
+Hand #15
+============================================================
+MonteCarlo-AI posts SB: 50
+Adaptive-AI posts BB: 100
+Adaptive-AI dealt: 6♣ 3♠
+MonteCarlo-AI dealt: 7♠ T♥
+Adaptive-AI: CHECK
+MonteCarlo-AI: CALL 50
+
+--- Flop: 7♦ 3♦ J♠ ---
+Adaptive-AI: CHECK
+MonteCarlo-AI: BET to 100
+Adaptive-AI: CALL 100
+MonteCarlo-AI: CHECK
+
+--- Turn: K♠ ---
+Adaptive-AI: BET to 169
+Adaptive-AI: CHECK
+MonteCarlo-AI: CALL 169
+
+--- River: 6♥ ---
+Adaptive-AI: BET to 661
+Adaptive-AI: CHECK
+MonteCarlo-AI: RAISE to 1360
+Adaptive-AI: RAISE to 2801
+Adaptive-AI: CHECK
+MonteCarlo-AI: RAISE to 5250
+Adaptive-AI: FOLD
+
+========================================
+SHOWDOWN
+========================================
+Community: 7♦ 3♦ J♠ K♠ 6♥
+
+MonteCarlo-AI wins 8789 (others folded)
+
+Chips: {'Adaptive-AI': 661, 'MonteCarlo-AI': 19339}
+
+
+============================================================
+Hand #16
+============================================================
+MonteCarlo-AI posts SB: 50
+Adaptive-AI posts BB: 100
+Adaptive-AI dealt: 3♣ 2♦
+MonteCarlo-AI dealt: K♠ 6♠
+Adaptive-AI: CHECK
+MonteCarlo-AI: CALL 50
+
+--- Flop: Q♠ Q♣ K♣ ---
+Adaptive-AI: CHECK
+MonteCarlo-AI: CHECK
+
+--- Turn: 4♠ ---
+Adaptive-AI: CHECK
+MonteCarlo-AI: CHECK
+
+--- River: 6♣ ---
+Adaptive-AI: CHECK
+MonteCarlo-AI: CHECK
+
+========================================
+SHOWDOWN
+========================================
+Community: Q♠ Q♣ K♣ 4♠ 6♣
+Adaptive-AI: 3♣ 2♦ -> 一对 (One Pair)
+MonteCarlo-AI: K♠ 6♠ -> 两对 (Two Pair)
+
+>>> MonteCarlo-AI wins 200 with 两对 (Two Pair) <<<
+
+Chips: {'Adaptive-AI': 561, 'MonteCarlo-AI': 19439}
+
+
+============================================================
+Hand #17
+============================================================
+Adaptive-AI posts SB: 50
+MonteCarlo-AI posts BB: 100
+Adaptive-AI dealt: A♠ T♣
+MonteCarlo-AI dealt: Q♦ 5♠
+Adaptive-AI: CALL 50
+MonteCarlo-AI: CHECK
+
+--- Flop: 4♠ Q♣ 3♣ ---
+Adaptive-AI: CHECK
+MonteCarlo-AI: CHECK
+
+--- Turn: J♦ ---
+Adaptive-AI: CHECK
+MonteCarlo-AI: CHECK
+
+--- River: 2♥ ---
+Adaptive-AI: CHECK
+MonteCarlo-AI: CHECK
+
+========================================
+SHOWDOWN
+========================================
+Community: 4♠ Q♣ 3♣ J♦ 2♥
+Adaptive-AI: A♠ T♣ -> 高牌 (High Card)
+MonteCarlo-AI: Q♦ 5♠ -> 一对 (One Pair)
+
+>>> MonteCarlo-AI wins 200 with 一对 (One Pair) <<<
+
+Chips: {'Adaptive-AI': 461, 'MonteCarlo-AI': 19539}
+
+
+============================================================
+Hand #18
+============================================================
+MonteCarlo-AI posts SB: 50
+Adaptive-AI posts BB: 100
+Adaptive-AI dealt: 9♠ J♦
+MonteCarlo-AI dealt: T♦ 7♠
+Adaptive-AI: CHECK
+MonteCarlo-AI: CALL 50
+
+--- Flop: 8♠ K♠ 8♥ ---
+Adaptive-AI: CHECK
+MonteCarlo-AI: CHECK
+
+--- Turn: 7♥ ---
+Adaptive-AI: CHECK
+MonteCarlo-AI: BET to 100
+Adaptive-AI: FOLD
+
+========================================
+SHOWDOWN
+========================================
+Community: 8♠ K♠ 8♥ 7♥
+
+MonteCarlo-AI wins 300 (others folded)
+
+Chips: {'Adaptive-AI': 361, 'MonteCarlo-AI': 19639}
+
+
+============================================================
+Hand #19
+============================================================
+MonteCarlo-AI posts SB: 50
+Adaptive-AI posts BB: 100
+Adaptive-AI dealt: J♦ 3♠
+MonteCarlo-AI dealt: 9♣ 8♦
+Adaptive-AI: CHECK
+MonteCarlo-AI: CALL 50
+
+--- Flop: 7♦ 5♥ 2♣ ---
+Adaptive-AI: BET to 100
+Adaptive-AI: CHECK
+MonteCarlo-AI: CALL 100
+
+--- Turn: 8♣ ---
+Adaptive-AI: CHECK
+MonteCarlo-AI: CHECK
+
+--- River: A♦ ---
+Adaptive-AI: CHECK
+MonteCarlo-AI: BET to 200
+Adaptive-AI: FOLD
+
+========================================
+SHOWDOWN
+========================================
+Community: 7♦ 5♥ 2♣ 8♣ A♦
+
+MonteCarlo-AI wins 600 (others folded)
+
+Chips: {'Adaptive-AI': 161, 'MonteCarlo-AI': 19839}
+
+
+============================================================
+Hand #20
+============================================================
+MonteCarlo-AI posts SB: 50
+Adaptive-AI posts BB: 100
+Adaptive-AI dealt: 7♣ T♦
+MonteCarlo-AI dealt: 4♠ K♣
+Adaptive-AI: CHECK
+MonteCarlo-AI: CALL 50
+
+--- Flop: K♥ 8♥ A♠ ---
+Adaptive-AI: BET to 61
+
+--- Turn: 8♣ ---
+
+--- River: 6♥ ---
+
+========================================
+SHOWDOWN
+========================================
+Community: K♥ 8♥ A♠ 8♣ 6♥
+Adaptive-AI: 7♣ T♦ -> 一对 (One Pair)
+MonteCarlo-AI: 4♠ K♣ -> 两对 (Two Pair)
+
+>>> MonteCarlo-AI wins 261 with 两对 (Two Pair) <<<
+
+Chips: {'Adaptive-AI': 0, 'MonteCarlo-AI': 20000}
+
+
+============================================================
+FINAL STATISTICS
+============================================================
+
+==================================================
+Player: MonteCarlo-AI
+==================================================
+  Hands Played:     20
+  Hands Won:        15 (75.0%)
+  Total Profit:     +10000
+  Avg Profit/Hand:  +500.0
+  Biggest Pot Won:  11848
+  VPIP:             130.0%
+  PFR:              5.0%
+  Aggression:       1.89
+  WTSD:             0.0%
+  W$SD:             0.0%
+  Actions: F=3 Ch=35 Ca=9 B=13 R=4 AI=0
+
+
+==================================================
+Player: Adaptive-AI
+==================================================
+  Hands Played:     20
+  Hands Won:        5 (25.0%)
+  Total Profit:     -10000
+  Avg Profit/Hand:  -500.0
+  Biggest Pot Won:  676
+  VPIP:             140.0%
+  PFR:              5.0%
+  Aggression:       0.56
+  WTSD:             0.0%
+  W$SD:             0.0%
+  Actions: F=10 Ch=46 Ca=18 B=8 R=2 AI=0
+
+
+======================================================================
+  DEMO 2: Multi-Player Tournament (4 players)
+  Adaptive AI vs Monte Carlo vs TAG-Bot vs LAG-Bot
+======================================================================
+
+============================================================
+Hand #1
+============================================================
+MonteCarlo posts SB: 50
+TAG-Bot posts BB: 100
+Adaptive-AI dealt: 9♣ 9♠
+MonteCarlo dealt: J♣ Q♥
+TAG-Bot dealt: 3♣ 2♦
+LAG-Bot dealt: J♦ 6♣
+Adaptive-AI: CALL 100
+MonteCarlo: CALL 50
+TAG-Bot: FOLD
+LAG-Bot: CALL 100
+
+--- Flop: 9♦ T♣ T♦ ---
+Adaptive-AI: BET to 345
+Adaptive-AI: CHECK
+MonteCarlo: CALL 345
+LAG-Bot: CALL 345
+
+--- Turn: 6♥ ---
+Adaptive-AI: BET to 1262
+Adaptive-AI: CHECK
+MonteCarlo: FOLD
+LAG-Bot: RAISE to 2610
+Adaptive-AI: RAISE to 7449
+Adaptive-AI: CHECK
+LAG-Bot: RAISE to 6945
+
+--- River: 8♦ ---
+Adaptive-AI: BET to 2106
+
+========================================
+SHOWDOWN
+========================================
+Community: 9♦ T♣ T♦ 6♥ 8♦
+Adaptive-AI: 9♣ 9♠ -> 葫芦 (Full House)
+LAG-Bot: J♦ 6♣ -> 两对 (Two Pair)
+
+>>> Adaptive-AI wins 17935 with 葫芦 (Full House) <<<
+
+Chips: {'Adaptive-AI': 17935, 'MonteCarlo': 9555, 'TAG-Bot': 9900, 'LAG-Bot': 2610}
+
+
+============================================================
+Hand #2
+============================================================
+TAG-Bot posts SB: 50
+LAG-Bot posts BB: 100
+Adaptive-AI dealt: 9♥ J♣
+MonteCarlo dealt: T♦ 9♣
+TAG-Bot dealt: 4♠ K♥
+LAG-Bot dealt: 5♣ 6♥
+Adaptive-AI: FOLD
+MonteCarlo: FOLD
+TAG-Bot: FOLD
+
+========================================
+SHOWDOWN
+========================================
+Community: 
+
+LAG-Bot wins 150 (others folded)
+
+Chips: {'Adaptive-AI': 17935, 'MonteCarlo': 9555, 'TAG-Bot': 9850, 'LAG-Bot': 2660}
+
+
+============================================================
+Hand #3
+============================================================
+TAG-Bot posts SB: 50
+LAG-Bot posts BB: 100
+Adaptive-AI dealt: 6♦ J♠
+MonteCarlo dealt: 8♣ K♥
+TAG-Bot dealt: 4♦ 7♠
+LAG-Bot dealt: 4♥ 6♥
+Adaptive-AI: FOLD
+MonteCarlo: FOLD
+TAG-Bot: CALL 50
+LAG-Bot: CHECK
+
+--- Flop: 5♦ 4♣ A♣ ---
+TAG-Bot: CHECK
+LAG-Bot: BET to 80
+TAG-Bot: CALL 80
+LAG-Bot: BET to 224
+TAG-Bot: CALL 144
+LAG-Bot: CHECK
+
+--- Turn: A♥ ---
+TAG-Bot: CHECK
+LAG-Bot: CHECK
+
+--- River: J♥ ---
+TAG-Bot: CHECK
+LAG-Bot: CHECK
+
+========================================
+SHOWDOWN
+========================================
+Community: 5♦ 4♣ A♣ A♥ J♥
+TAG-Bot: 4♦ 7♠ -> 两对 (Two Pair)
+LAG-Bot: 4♥ 6♥ -> 两对 (Two Pair)
+
+>>> TAG-Bot wins 324 with 两对 (Two Pair) <<<
+
+>>> LAG-Bot wins 324 with 两对 (Two Pair) <<<
+
+Chips: {'Adaptive-AI': 17935, 'MonteCarlo': 9555, 'TAG-Bot': 9850, 'LAG-Bot': 2660}
+
+
+============================================================
+Hand #4
+============================================================
+LAG-Bot posts SB: 50
+Adaptive-AI posts BB: 100
+Adaptive-AI dealt: T♠ K♣
+MonteCarlo dealt: K♥ 8♣
+TAG-Bot dealt: 8♠ K♦
+LAG-Bot dealt: 2♥ 7♥
+Adaptive-AI: CHECK
+MonteCarlo: FOLD
+TAG-Bot: CALL 100
+LAG-Bot: FOLD
+
+--- Flop: 2♠ J♣ 6♠ ---
+Adaptive-AI: BET to 102
+Adaptive-AI: CHECK
+TAG-Bot: FOLD
+
+========================================
+SHOWDOWN
+========================================
+Community: 2♠ J♣ 6♠
+
+Adaptive-AI wins 352 (others folded)
+
+Chips: {'Adaptive-AI': 18085, 'MonteCarlo': 9555, 'TAG-Bot': 9750, 'LAG-Bot': 2610}
+
+
+============================================================
+Hand #5
+============================================================
+LAG-Bot posts SB: 50
+Adaptive-AI posts BB: 100
+Adaptive-AI dealt: 8♣ 2♣
+MonteCarlo dealt: 7♠ 4♣
+TAG-Bot dealt: J♥ 9♠
+LAG-Bot dealt: 8♠ 3♥
+Adaptive-AI: CHECK
+MonteCarlo: FOLD
+TAG-Bot: RAISE to 300
+Adaptive-AI: FOLD
+TAG-Bot: CHECK
+LAG-Bot: FOLD
+
+========================================
+SHOWDOWN
+========================================
+Community: 
+
+TAG-Bot wins 450 (others folded)
+
+Chips: {'Adaptive-AI': 17985, 'MonteCarlo': 9555, 'TAG-Bot': 9900, 'LAG-Bot': 2560}
+
+
+============================================================
+Hand #6
+============================================================
+LAG-Bot posts SB: 50
+Adaptive-AI posts BB: 100
+Adaptive-AI dealt: J♠ 8♦
+MonteCarlo dealt: 5♦ 4♠
+TAG-Bot dealt: 9♥ 8♣
+LAG-Bot dealt: 3♠ 4♥
+Adaptive-AI: CHECK
+MonteCarlo: FOLD
+TAG-Bot: CALL 100
+LAG-Bot: FOLD
+
+--- Flop: A♥ A♦ K♦ ---
+Adaptive-AI: CHECK
+TAG-Bot: CHECK
+
+--- Turn: 6♦ ---
+Adaptive-AI: BET to 102
+Adaptive-AI: CHECK
+TAG-Bot: CALL 102
+
+--- River: 2♥ ---
+Adaptive-AI: CHECK
+TAG-Bot: CHECK
+
+========================================
+SHOWDOWN
+========================================
+Community: A♥ A♦ K♦ 6♦ 2♥
+Adaptive-AI: J♠ 8♦ -> 一对 (One Pair)
+TAG-Bot: 9♥ 8♣ -> 一对 (One Pair)
+
+>>> Adaptive-AI wins 454 with 一对 (One Pair) <<<
+
+Chips: {'Adaptive-AI': 18237, 'MonteCarlo': 9555, 'TAG-Bot': 9698, 'LAG-Bot': 2510}
+
+
+============================================================
+Hand #7
+============================================================
+Adaptive-AI posts SB: 50
+MonteCarlo posts BB: 100
+Adaptive-AI dealt: 7♦ 5♦
+MonteCarlo dealt: T♣ K♦
+TAG-Bot dealt: T♦ 7♣
+LAG-Bot dealt: 7♥ 6♥
+Adaptive-AI: FOLD
+MonteCarlo: CHECK
+TAG-Bot: CALL 100
+LAG-Bot: CALL 100
+
+--- Flop: 8♥ 5♥ Q♦ ---
+MonteCarlo: CHECK
+TAG-Bot: CHECK
+LAG-Bot: CHECK
+
+--- Turn: K♥ ---
+MonteCarlo: BET to 175
+MonteCarlo: CHECK
+TAG-Bot: FOLD
+LAG-Bot: CALL 175
+
+--- River: 4♠ ---
+MonteCarlo: CHECK
+LAG-Bot: CHECK
+
+========================================
+SHOWDOWN
+========================================
+Community: 8♥ 5♥ Q♦ K♥ 4♠
+MonteCarlo: T♣ K♦ -> 一对 (One Pair)
+LAG-Bot: 7♥ 6♥ -> 同花 (Flush)
+
+>>> LAG-Bot wins 700 with 同花 (Flush) <<<
+
+Chips: {'Adaptive-AI': 18187, 'MonteCarlo': 9280, 'TAG-Bot': 9598, 'LAG-Bot': 2935}
+
+
+============================================================
+Hand #8
+============================================================
+MonteCarlo posts SB: 50
+TAG-Bot posts BB: 100
+Adaptive-AI dealt: 3♠ K♠
+MonteCarlo dealt: 7♠ Q♣
+TAG-Bot dealt: 4♠ 2♦
+LAG-Bot dealt: 9♣ J♠
+Adaptive-AI: FOLD
+MonteCarlo: CALL 50
+TAG-Bot: FOLD
+LAG-Bot: CALL 100
+
+--- Flop: 7♣ A♥ J♦ ---
+MonteCarlo: CHECK
+LAG-Bot: BET to 120
+MonteCarlo: CALL 120
+LAG-Bot: BET to 336
+MonteCarlo: CALL 216
+LAG-Bot: CHECK
+
+--- Turn: 9♥ ---
+MonteCarlo: BET to 486
+MonteCarlo: CHECK
+LAG-Bot: CALL 486
+
+--- River: 3♣ ---
+MonteCarlo: CHECK
+LAG-Bot: CHECK
+
+========================================
+SHOWDOWN
+========================================
+Community: 7♣ A♥ J♦ 9♥ 3♣
+MonteCarlo: 7♠ Q♣ -> 一对 (One Pair)
+LAG-Bot: 9♣ J♠ -> 两对 (Two Pair)
+
+>>> LAG-Bot wins 1944 with 两对 (Two Pair) <<<
+
+Chips: {'Adaptive-AI': 18187, 'MonteCarlo': 8358, 'TAG-Bot': 9498, 'LAG-Bot': 3957}
+
+
+============================================================
+Hand #9
+============================================================
+TAG-Bot posts SB: 50
+LAG-Bot posts BB: 100
+Adaptive-AI dealt: Q♦ 5♦
+MonteCarlo dealt: 6♥ 9♦
+TAG-Bot dealt: 5♠ 8♦
+LAG-Bot dealt: K♦ 6♦
+Adaptive-AI: FOLD
+MonteCarlo: FOLD
+TAG-Bot: FOLD
+
+========================================
+SHOWDOWN
+========================================
+Community: 
+
+LAG-Bot wins 150 (others folded)
+
+Chips: {'Adaptive-AI': 18187, 'MonteCarlo': 8358, 'TAG-Bot': 9448, 'LAG-Bot': 4007}
+
+
+============================================================
+Hand #10
+============================================================
+TAG-Bot posts SB: 50
+LAG-Bot posts BB: 100
+Adaptive-AI dealt: 3♣ 2♦
+MonteCarlo dealt: 5♥ 6♥
+TAG-Bot dealt: 2♠ 7♥
+LAG-Bot dealt: 9♥ 9♠
+Adaptive-AI: FOLD
+MonteCarlo: FOLD
+TAG-Bot: FOLD
+
+========================================
+SHOWDOWN
+========================================
+Community: 
+
+LAG-Bot wins 150 (others folded)
+
+Chips: {'Adaptive-AI': 18187, 'MonteCarlo': 8358, 'TAG-Bot': 9398, 'LAG-Bot': 4057}
+
+
+============================================================
+Hand #11
+============================================================
+TAG-Bot posts SB: 50
+LAG-Bot posts BB: 100
+Adaptive-AI dealt: J♦ 3♠
+MonteCarlo dealt: J♥ 6♥
+TAG-Bot dealt: Q♥ J♠
+LAG-Bot dealt: K♠ 4♦
+Adaptive-AI: FOLD
+MonteCarlo: FOLD
+TAG-Bot: RAISE to 300
+TAG-Bot: CHECK
+LAG-Bot: FOLD
+
+========================================
+SHOWDOWN
+========================================
+Community: 
+
+TAG-Bot wins 400 (others folded)
+
+Chips: {'Adaptive-AI': 18187, 'MonteCarlo': 8358, 'TAG-Bot': 9498, 'LAG-Bot': 3957}
+
+
+============================================================
+Hand #12
+============================================================
+TAG-Bot posts SB: 50
+LAG-Bot posts BB: 100
+Adaptive-AI dealt: T♠ 3♥
+MonteCarlo dealt: J♦ 7♦
+TAG-Bot dealt: K♥ 9♦
+LAG-Bot dealt: 3♦ 9♥
+Adaptive-AI: FOLD
+MonteCarlo: FOLD
+TAG-Bot: RAISE to 300
+TAG-Bot: CHECK
+LAG-Bot: FOLD
+
+========================================
+SHOWDOWN
+========================================
+Community: 
+
+TAG-Bot wins 400 (others folded)
+
+Chips: {'Adaptive-AI': 18187, 'MonteCarlo': 8358, 'TAG-Bot': 9598, 'LAG-Bot': 3857}
+
+
+============================================================
+Hand #13
+============================================================
+TAG-Bot posts SB: 50
+LAG-Bot posts BB: 100
+Adaptive-AI dealt: J♦ 5♥
+MonteCarlo dealt: 3♦ 9♣
+TAG-Bot dealt: Q♣ 2♣
+LAG-Bot dealt: 5♦ A♠
+Adaptive-AI: FOLD
+MonteCarlo: FOLD
+TAG-Bot: FOLD
+
+========================================
+SHOWDOWN
+========================================
+Community: 
+
+LAG-Bot wins 150 (others folded)
+
+Chips: {'Adaptive-AI': 18187, 'MonteCarlo': 8358, 'TAG-Bot': 9548, 'LAG-Bot': 3907}
+
+
+============================================================
+Hand #14
+============================================================
+TAG-Bot posts SB: 50
+LAG-Bot posts BB: 100
+Adaptive-AI dealt: 2♣ J♣
+MonteCarlo dealt: 8♠ 8♣
+TAG-Bot dealt: 2♥ 5♦
+LAG-Bot dealt: 9♦ J♦
+Adaptive-AI: FOLD
+MonteCarlo: CALL 100
+TAG-Bot: FOLD
+LAG-Bot: CHECK
+
+--- Flop: 3♦ 2♠ 4♥ ---
+MonteCarlo: BET to 125
+MonteCarlo: BET to 312
+MonteCarlo: CHECK
+LAG-Bot: FOLD
+
+========================================
+SHOWDOWN
+========================================
+Community: 3♦ 2♠ 4♥
+
+MonteCarlo wins 562 (others folded)
+
+Chips: {'Adaptive-AI': 18187, 'MonteCarlo': 8508, 'TAG-Bot': 9498, 'LAG-Bot': 3807}
+
+
+============================================================
+Hand #15
+============================================================
+TAG-Bot posts SB: 50
+LAG-Bot posts BB: 100
+Adaptive-AI dealt: J♦ 2♠
+MonteCarlo dealt: 7♦ 2♥
+TAG-Bot dealt: K♥ 6♦
+LAG-Bot dealt: J♠ 8♦
+Adaptive-AI: FOLD
+MonteCarlo: FOLD
+TAG-Bot: CALL 50
+LAG-Bot: CHECK
+
+--- Flop: 3♣ K♦ Q♠ ---
+TAG-Bot: CHECK
+LAG-Bot: CHECK
+
+--- Turn: 4♥ ---
+TAG-Bot: BET to 80
+TAG-Bot: BET to 192
+TAG-Bot: CHECK
+LAG-Bot: FOLD
+
+========================================
+SHOWDOWN
+========================================
+Community: 3♣ K♦ Q♠ 4♥
+
+TAG-Bot wins 392 (others folded)
+
+Chips: {'Adaptive-AI': 18187, 'MonteCarlo': 8508, 'TAG-Bot': 9598, 'LAG-Bot': 3707}
+
+
+============================================================
+Hand #16
+============================================================
+TAG-Bot posts SB: 50
+LAG-Bot posts BB: 100
+Adaptive-AI dealt: J♠ 5♦
+MonteCarlo dealt: 2♠ 7♣
+TAG-Bot dealt: Q♣ J♦
+LAG-Bot dealt: T♥ 7♦
+Adaptive-AI: FOLD
+MonteCarlo: FOLD
+TAG-Bot: RAISE to 300
+TAG-Bot: CHECK
+LAG-Bot: CALL 200
+
+--- Flop: 2♦ A♠ 5♥ ---
+TAG-Bot: CHECK
+LAG-Bot: CHECK
+
+--- Turn: 9♣ ---
+TAG-Bot: CHECK
+LAG-Bot: CHECK
+
+--- River: 7♥ ---
+TAG-Bot: CHECK
+LAG-Bot: BET to 240
+TAG-Bot: FOLD
+
+========================================
+SHOWDOWN
+========================================
+Community: 2♦ A♠ 5♥ 9♣ 7♥
+
+LAG-Bot wins 840 (others folded)
+
+Chips: {'Adaptive-AI': 18187, 'MonteCarlo': 8508, 'TAG-Bot': 9298, 'LAG-Bot': 4007}
+
+
+============================================================
+Hand #17
+============================================================
+TAG-Bot posts SB: 50
+LAG-Bot posts BB: 100
+Adaptive-AI dealt: 5♥ 4♦
+MonteCarlo dealt: 7♠ T♥
+TAG-Bot dealt: 2♥ 9♦
+LAG-Bot dealt: 6♦ J♥
+Adaptive-AI: FOLD
+MonteCarlo: FOLD
+TAG-Bot: FOLD
+
+========================================
+SHOWDOWN
+========================================
+Community: 
+
+LAG-Bot wins 150 (others folded)
+
+Chips: {'Adaptive-AI': 18187, 'MonteCarlo': 8508, 'TAG-Bot': 9248, 'LAG-Bot': 4057}
+
+
+============================================================
+Hand #18
+============================================================
+TAG-Bot posts SB: 50
+LAG-Bot posts BB: 100
+Adaptive-AI dealt: K♣ 3♣
+MonteCarlo dealt: 9♣ 8♣
+TAG-Bot dealt: 6♣ 3♥
+LAG-Bot dealt: 7♣ 5♦
+Adaptive-AI: FOLD
+MonteCarlo: CALL 100
+TAG-Bot: FOLD
+LAG-Bot: CHECK
+
+--- Flop: 6♦ 2♥ T♠ ---
+MonteCarlo: CHECK
+LAG-Bot: CHECK
+
+--- Turn: 7♦ ---
+MonteCarlo: CHECK
+LAG-Bot: BET to 100
+MonteCarlo: RAISE to 380
+MonteCarlo: CHECK
+LAG-Bot: CALL 280
+
+--- River: 8♠ ---
+MonteCarlo: CHECK
+LAG-Bot: BET to 404
+MonteCarlo: RAISE to 1535
+MonteCarlo: CHECK
+LAG-Bot: CALL 1131
+
+========================================
+SHOWDOWN
+========================================
+Community: 6♦ 2♥ T♠ 7♦ 8♠
+MonteCarlo: 9♣ 8♣ -> 顺子 (Straight)
+LAG-Bot: 7♣ 5♦ -> 一对 (One Pair)
+
+>>> MonteCarlo wins 4080 with 顺子 (Straight) <<<
+
+Chips: {'Adaptive-AI': 18187, 'MonteCarlo': 10573, 'TAG-Bot': 9198, 'LAG-Bot': 2042}
+
+
+============================================================
+Hand #19
+============================================================
+LAG-Bot posts SB: 50
+Adaptive-AI posts BB: 100
+Adaptive-AI dealt: Q♥ T♠
+MonteCarlo dealt: 3♥ 5♦
+TAG-Bot dealt: 6♠ T♥
+LAG-Bot dealt: 6♦ 4♠
+Adaptive-AI: CHECK
+MonteCarlo: FOLD
+TAG-Bot: FOLD
+LAG-Bot: CALL 50
+
+--- Flop: 2♣ T♦ 8♠ ---
+Adaptive-AI: BET to 172
+Adaptive-AI: CHECK
+LAG-Bot: FOLD
+
+========================================
+SHOWDOWN
+========================================
+Community: 2♣ T♦ 8♠
+
+Adaptive-AI wins 372 (others folded)
+
+Chips: {'Adaptive-AI': 18287, 'MonteCarlo': 10573, 'TAG-Bot': 9198, 'LAG-Bot': 1942}
+
+
+============================================================
+Hand #20
+============================================================
+LAG-Bot posts SB: 50
+Adaptive-AI posts BB: 100
+Adaptive-AI dealt: 9♦ A♦
+MonteCarlo dealt: 7♠ 6♦
+TAG-Bot dealt: T♦ 6♠
+LAG-Bot dealt: 3♣ 6♥
+Adaptive-AI: CHECK
+MonteCarlo: FOLD
+TAG-Bot: FOLD
+LAG-Bot: CALL 50
+
+--- Flop: T♣ 9♣ 7♥ ---
+Adaptive-AI: BET to 122
+Adaptive-AI: CHECK
+LAG-Bot: FOLD
+
+========================================
+SHOWDOWN
+========================================
+Community: T♣ 9♣ 7♥
+
+Adaptive-AI wins 322 (others folded)
+
+Chips: {'Adaptive-AI': 18387, 'MonteCarlo': 10573, 'TAG-Bot': 9198, 'LAG-Bot': 1842}
+
+
+============================================================
+Hand #21
+============================================================
+LAG-Bot posts SB: 50
+Adaptive-AI posts BB: 100
+Adaptive-AI dealt: 9♥ 2♥
+MonteCarlo dealt: 7♦ 6♠
+TAG-Bot dealt: 5♣ J♠
+LAG-Bot dealt: Q♦ A♣
+Adaptive-AI: CHECK
+MonteCarlo: FOLD
+TAG-Bot: FOLD
+LAG-Bot: RAISE to 300
+Adaptive-AI: CALL 200
+LAG-Bot: CHECK
+
+--- Flop: A♥ 9♣ 9♠ ---
+Adaptive-AI: BET to 518
+Adaptive-AI: CHECK
+LAG-Bot: RAISE to 1077
+Adaptive-AI: RAISE to 3008
+Adaptive-AI: CHECK
+LAG-Bot: FOLD
+
+========================================
+SHOWDOWN
+========================================
+Community: A♥ 9♣ 9♠
+
+Adaptive-AI wins 4685 (others folded)
+
+Chips: {'Adaptive-AI': 19764, 'MonteCarlo': 10573, 'TAG-Bot': 9198, 'LAG-Bot': 465}
+
+
+============================================================
+Hand #22
+============================================================
+LAG-Bot posts SB: 50
+Adaptive-AI posts BB: 100
+Adaptive-AI dealt: 4♣ 7♦
+MonteCarlo dealt: A♦ 6♠
+TAG-Bot dealt: 4♠ 3♣
+LAG-Bot dealt: 8♦ 5♣
+Adaptive-AI: CHECK
+MonteCarlo: FOLD
+TAG-Bot: FOLD
+LAG-Bot: FOLD
+
+========================================
+SHOWDOWN
+========================================
+Community: 
+
+Adaptive-AI wins 150 (others folded)
+
+Chips: {'Adaptive-AI': 19814, 'MonteCarlo': 10573, 'TAG-Bot': 9198, 'LAG-Bot': 415}
+
+
+============================================================
+Hand #23
+============================================================
+LAG-Bot posts SB: 50
+Adaptive-AI posts BB: 100
+Adaptive-AI dealt: 9♠ 8♣
+MonteCarlo dealt: J♣ 3♥
+TAG-Bot dealt: 4♣ 8♦
+LAG-Bot dealt: Q♦ A♠
+Adaptive-AI: CHECK
+MonteCarlo: FOLD
+TAG-Bot: CALL 100
+LAG-Bot: RAISE to 300
+Adaptive-AI: FOLD
+TAG-Bot: FOLD
+
+========================================
+SHOWDOWN
+========================================
+Community: 
+
+LAG-Bot wins 500 (others folded)
+
+Chips: {'Adaptive-AI': 19714, 'MonteCarlo': 10573, 'TAG-Bot': 9098, 'LAG-Bot': 615}
+
+
+============================================================
+Hand #24
+============================================================
+LAG-Bot posts SB: 50
+Adaptive-AI posts BB: 100
+Adaptive-AI dealt: J♥ Q♠
+MonteCarlo dealt: 2♣ 8♠
+TAG-Bot dealt: 7♣ 8♦
+LAG-Bot dealt: K♥ 4♥
+Adaptive-AI: CHECK
+MonteCarlo: FOLD
+TAG-Bot: FOLD
+LAG-Bot: FOLD
+
+========================================
+SHOWDOWN
+========================================
+Community: 
+
+Adaptive-AI wins 150 (others folded)
+
+Chips: {'Adaptive-AI': 19764, 'MonteCarlo': 10573, 'TAG-Bot': 9098, 'LAG-Bot': 565}
+
+
+============================================================
+Hand #25
+============================================================
+LAG-Bot posts SB: 50
+Adaptive-AI posts BB: 100
+Adaptive-AI dealt: 2♦ 6♦
+MonteCarlo dealt: 6♣ 8♠
+TAG-Bot dealt: T♥ 2♣
+LAG-Bot dealt: 9♥ 8♥
+Adaptive-AI: CHECK
+MonteCarlo: FOLD
+TAG-Bot: FOLD
+LAG-Bot: CALL 50
+
+--- Flop: A♠ K♦ 7♠ ---
+Adaptive-AI: CHECK
+LAG-Bot: CHECK
+
+--- Turn: 6♥ ---
+Adaptive-AI: BET to 122
+Adaptive-AI: CHECK
+LAG-Bot: FOLD
+
+========================================
+SHOWDOWN
+========================================
+Community: A♠ K♦ 7♠ 6♥
+
+Adaptive-AI wins 322 (others folded)
+
+Chips: {'Adaptive-AI': 19864, 'MonteCarlo': 10573, 'TAG-Bot': 9098, 'LAG-Bot': 465}
+
+
+============================================================
+Hand #26
+============================================================
+LAG-Bot posts SB: 50
+Adaptive-AI posts BB: 100
+Adaptive-AI dealt: K♣ Q♥
+MonteCarlo dealt: 5♣ 6♥
+TAG-Bot dealt: A♥ 5♥
+LAG-Bot dealt: 9♠ J♣
+Adaptive-AI: CHECK
+MonteCarlo: FOLD
+TAG-Bot: FOLD
+LAG-Bot: CALL 50
+
+--- Flop: 6♦ 4♥ 7♥ ---
+Adaptive-AI: CHECK
+LAG-Bot: CHECK
+
+--- Turn: T♥ ---
+Adaptive-AI: CHECK
+LAG-Bot: CHECK
+
+--- River: 3♠ ---
+Adaptive-AI: CHECK
+LAG-Bot: CHECK
+
+========================================
+SHOWDOWN
+========================================
+Community: 6♦ 4♥ 7♥ T♥ 3♠
+Adaptive-AI: K♣ Q♥ -> 高牌 (High Card)
+LAG-Bot: 9♠ J♣ -> 高牌 (High Card)
+
+>>> Adaptive-AI wins 200 with 高牌 (High Card) <<<
+
+Chips: {'Adaptive-AI': 19964, 'MonteCarlo': 10573, 'TAG-Bot': 9098, 'LAG-Bot': 365}
+
+
+============================================================
+Hand #27
+============================================================
+Adaptive-AI posts SB: 50
+MonteCarlo posts BB: 100
+Adaptive-AI dealt: T♥ 7♦
+MonteCarlo dealt: J♦ Q♦
+TAG-Bot dealt: 2♦ 2♥
+LAG-Bot dealt: A♥ 9♥
+Adaptive-AI: FOLD
+MonteCarlo: CHECK
+TAG-Bot: FOLD
+LAG-Bot: CALL 100
+
+--- Flop: K♠ 8♥ 8♦ ---
+MonteCarlo: CHECK
+LAG-Bot: BET to 100
+MonteCarlo: CALL 100
+LAG-Bot: BET to 165
+MonteCarlo: CALL 65
+LAG-Bot: CHECK
+
+--- Turn: Q♠ ---
+MonteCarlo: BET to 290
+MonteCarlo: BET to 725
+MonteCarlo: CHECK
+LAG-Bot: FOLD
+
+========================================
+SHOWDOWN
+========================================
+Community: K♠ 8♥ 8♦ Q♠
+
+MonteCarlo wins 1305 (others folded)
+
+Chips: {'Adaptive-AI': 19914, 'MonteCarlo': 10888, 'TAG-Bot': 9098, 'LAG-Bot': 100}
+
+
+============================================================
+Hand #28
+============================================================
+Adaptive-AI posts SB: 50
+MonteCarlo posts BB: 100
+Adaptive-AI dealt: 9♦ 3♣
+MonteCarlo dealt: 4♠ 6♣
+TAG-Bot dealt: 6♠ 9♠
+LAG-Bot dealt: A♦ 2♠
+Adaptive-AI: FOLD
+MonteCarlo: CHECK
+TAG-Bot: CALL 100
+LAG-Bot: CALL 100
+
+--- Flop: T♦ 5♥ 2♥ ---
+MonteCarlo: CHECK
+TAG-Bot: CHECK
+
+--- Turn: 3♠ ---
+MonteCarlo: CHECK
+TAG-Bot: CHECK
+
+--- River: K♣ ---
+MonteCarlo: CHECK
+TAG-Bot: CHECK
+
+========================================
+SHOWDOWN
+========================================
+Community: T♦ 5♥ 2♥ 3♠ K♣
+MonteCarlo: 4♠ 6♣ -> 顺子 (Straight)
+TAG-Bot: 6♠ 9♠ -> 高牌 (High Card)
+LAG-Bot: A♦ 2♠ -> 一对 (One Pair)
+
+>>> MonteCarlo wins 350 with 顺子 (Straight) <<<
+
+Chips: {'Adaptive-AI': 19864, 'MonteCarlo': 11138, 'TAG-Bot': 8998, 'LAG-Bot': 0}
+
+
+============================================================
+Hand #29
+============================================================
+MonteCarlo posts SB: 50
+TAG-Bot posts BB: 100
+Adaptive-AI dealt: A♠ K♠
+MonteCarlo dealt: 9♠ 9♦
+TAG-Bot dealt: A♥ 8♣
+Adaptive-AI: CALL 100
+MonteCarlo: CALL 50
+TAG-Bot: CHECK
+
+--- Flop: 5♥ T♠ 4♦ ---
+Adaptive-AI: CHECK
+MonteCarlo: CHECK
+TAG-Bot: CHECK
+
+--- Turn: 7♥ ---
+Adaptive-AI: CHECK
+MonteCarlo: CHECK
+TAG-Bot: CHECK
+
+--- River: K♣ ---
+Adaptive-AI: BET to 194
+Adaptive-AI: CHECK
+MonteCarlo: CALL 194
+TAG-Bot: CALL 194
+
+========================================
+SHOWDOWN
+========================================
+Community: 5♥ T♠ 4♦ 7♥ K♣
+Adaptive-AI: A♠ K♠ -> 一对 (One Pair)
+MonteCarlo: 9♠ 9♦ -> 一对 (One Pair)
+TAG-Bot: A♥ 8♣ -> 高牌 (High Card)
+
+>>> Adaptive-AI wins 882 with 一对 (One Pair) <<<
+
+Chips: {'Adaptive-AI': 20452, 'MonteCarlo': 10844, 'TAG-Bot': 8704, 'LAG-Bot': 0}
+
+
+============================================================
+Hand #30
+============================================================
+TAG-Bot posts SB: 50
+Adaptive-AI posts BB: 100
+Adaptive-AI dealt: J♠ 5♥
+MonteCarlo dealt: K♣ 6♠
+TAG-Bot dealt: J♦ 3♠
+Adaptive-AI: CHECK
+MonteCarlo: FOLD
+TAG-Bot: FOLD
+
+========================================
+SHOWDOWN
+========================================
+Community: 
+
+Adaptive-AI wins 150 (others folded)
+
+Chips: {'Adaptive-AI': 20502, 'MonteCarlo': 10844, 'TAG-Bot': 8654, 'LAG-Bot': 0}
+
+
+============================================================
+Hand #31
+============================================================
+TAG-Bot posts SB: 50
+Adaptive-AI posts BB: 100
+Adaptive-AI dealt: 2♠ 3♣
+MonteCarlo dealt: 9♥ 6♦
+TAG-Bot dealt: 4♣ 4♠
+Adaptive-AI: CHECK
+MonteCarlo: FOLD
+TAG-Bot: CALL 50
+
+--- Flop: K♥ K♠ T♦ ---
+Adaptive-AI: CHECK
+TAG-Bot: CHECK
+
+--- Turn: A♥ ---
+Adaptive-AI: CHECK
+TAG-Bot: CHECK
+
+--- River: Q♥ ---
+Adaptive-AI: CHECK
+TAG-Bot: CHECK
+
+========================================
+SHOWDOWN
+========================================
+Community: K♥ K♠ T♦ A♥ Q♥
+Adaptive-AI: 2♠ 3♣ -> 一对 (One Pair)
+TAG-Bot: 4♣ 4♠ -> 两对 (Two Pair)
+
+>>> TAG-Bot wins 200 with 两对 (Two Pair) <<<
+
+Chips: {'Adaptive-AI': 20402, 'MonteCarlo': 10844, 'TAG-Bot': 8754, 'LAG-Bot': 0}
+
+
+============================================================
+Hand #32
+============================================================
+Adaptive-AI posts SB: 50
+MonteCarlo posts BB: 100
+Adaptive-AI dealt: J♠ 4♥
+MonteCarlo dealt: 8♦ 9♦
+TAG-Bot dealt: 4♠ 3♥
+Adaptive-AI: FOLD
+MonteCarlo: CHECK
+TAG-Bot: FOLD
+
+========================================
+SHOWDOWN
+========================================
+Community: 
+
+MonteCarlo wins 150 (others folded)
+
+Chips: {'Adaptive-AI': 20352, 'MonteCarlo': 10894, 'TAG-Bot': 8754, 'LAG-Bot': 0}
+
+
+============================================================
+Hand #33
+============================================================
+Adaptive-AI posts SB: 50
+MonteCarlo posts BB: 100
+Adaptive-AI dealt: J♥ 4♥
+MonteCarlo dealt: 3♠ 7♣
+TAG-Bot dealt: A♥ 4♣
+Adaptive-AI: FOLD
+MonteCarlo: CHECK
+TAG-Bot: FOLD
+
+========================================
+SHOWDOWN
+========================================
+Community: 
+
+MonteCarlo wins 150 (others folded)
+
+Chips: {'Adaptive-AI': 20302, 'MonteCarlo': 10944, 'TAG-Bot': 8754, 'LAG-Bot': 0}
+
+
+============================================================
+Hand #34
+============================================================
+Adaptive-AI posts SB: 50
+MonteCarlo posts BB: 100
+Adaptive-AI dealt: A♣ T♠
+MonteCarlo dealt: T♣ 9♠
+TAG-Bot dealt: 4♥ 4♠
+Adaptive-AI: CALL 50
+MonteCarlo: CHECK
+TAG-Bot: CALL 100
+
+--- Flop: 7♦ T♥ A♠ ---
+Adaptive-AI: BET to 259
+Adaptive-AI: CHECK
+MonteCarlo: CALL 259
+TAG-Bot: CALL 259
+
+--- Turn: 9♥ ---
+Adaptive-AI: BET to 930
+Adaptive-AI: CHECK
+MonteCarlo: CALL 930
+TAG-Bot: CALL 930
+
+--- River: Q♣ ---
+Adaptive-AI: BET to 3402
+Adaptive-AI: CHECK
+MonteCarlo: RAISE to 9217
+Adaptive-AI: RAISE to 15611
+Adaptive-AI: CHECK
+MonteCarlo: FOLD
+TAG-Bot: FOLD
+
+========================================
+SHOWDOWN
+========================================
+Community: 7♦ T♥ A♠ 9♥ Q♣
+
+Adaptive-AI wins 28695 (others folded)
+
+Chips: {'Adaptive-AI': 32097, 'MonteCarlo': 438, 'TAG-Bot': 7465, 'LAG-Bot': 0}
+
+
+============================================================
+Hand #35
+============================================================
+Adaptive-AI posts SB: 50
+MonteCarlo posts BB: 100
+Adaptive-AI dealt: K♣ 3♥
+MonteCarlo dealt: 6♠ T♠
+TAG-Bot dealt: J♠ A♣
+Adaptive-AI: FOLD
+MonteCarlo: CHECK
+TAG-Bot: CALL 100
+
+--- Flop: 5♠ T♦ 4♦ ---
+MonteCarlo: CHECK
+TAG-Bot: CHECK
+
+--- Turn: Q♦ ---
+MonteCarlo: BET to 125
+MonteCarlo: CHECK
+TAG-Bot: FOLD
+
+========================================
+SHOWDOWN
+========================================
+Community: 5♠ T♦ 4♦ Q♦
+
+MonteCarlo wins 375 (others folded)
+
+Chips: {'Adaptive-AI': 32047, 'MonteCarlo': 588, 'TAG-Bot': 7365, 'LAG-Bot': 0}
+
+
+============================================================
+Hand #36
+============================================================
+Adaptive-AI posts SB: 50
+MonteCarlo posts BB: 100
+Adaptive-AI dealt: T♣ 7♣
+MonteCarlo dealt: 2♥ 3♦
+TAG-Bot dealt: 5♣ 3♥
+Adaptive-AI: FOLD
+MonteCarlo: CHECK
+TAG-Bot: FOLD
+
+========================================
+SHOWDOWN
+========================================
+Community: 
+
+MonteCarlo wins 150 (others folded)
+
+Chips: {'Adaptive-AI': 31997, 'MonteCarlo': 638, 'TAG-Bot': 7365, 'LAG-Bot': 0}
+
+
+============================================================
+Hand #37
+============================================================
+Adaptive-AI posts SB: 50
+MonteCarlo posts BB: 100
+Adaptive-AI dealt: 3♦ 4♠
+MonteCarlo dealt: 9♠ T♣
+TAG-Bot dealt: A♥ 9♥
+Adaptive-AI: FOLD
+MonteCarlo: CHECK
+TAG-Bot: CALL 100
+
+--- Flop: T♦ 8♠ 8♥ ---
+MonteCarlo: CHECK
+TAG-Bot: CHECK
+
+--- Turn: K♦ ---
+MonteCarlo: CHECK
+TAG-Bot: CHECK
+
+--- River: A♣ ---
+MonteCarlo: CHECK
+TAG-Bot: CHECK
+
+========================================
+SHOWDOWN
+========================================
+Community: T♦ 8♠ 8♥ K♦ A♣
+MonteCarlo: 9♠ T♣ -> 两对 (Two Pair)
+TAG-Bot: A♥ 9♥ -> 两对 (Two Pair)
+
+>>> TAG-Bot wins 250 with 两对 (Two Pair) <<<
+
+Chips: {'Adaptive-AI': 31947, 'MonteCarlo': 538, 'TAG-Bot': 7515, 'LAG-Bot': 0}
+
+
+============================================================
+Hand #38
+============================================================
+MonteCarlo posts SB: 50
+TAG-Bot posts BB: 100
+Adaptive-AI dealt: 2♣ K♠
+MonteCarlo dealt: 7♠ 6♠
+TAG-Bot dealt: T♣ A♦
+Adaptive-AI: FOLD
+MonteCarlo: CALL 50
+TAG-Bot: CHECK
+
+--- Flop: K♣ 2♦ Q♥ ---
+MonteCarlo: CHECK
+TAG-Bot: CHECK
+
+--- Turn: A♥ ---
+MonteCarlo: BET to 100
+MonteCarlo: CHECK
+TAG-Bot: CALL 100
+
+--- River: 9♦ ---
+MonteCarlo: CHECK
+TAG-Bot: CHECK
+
+========================================
+SHOWDOWN
+========================================
+Community: K♣ 2♦ Q♥ A♥ 9♦
+MonteCarlo: 7♠ 6♠ -> 高牌 (High Card)
+TAG-Bot: T♣ A♦ -> 一对 (One Pair)
+
+>>> TAG-Bot wins 400 with 一对 (One Pair) <<<
+
+Chips: {'Adaptive-AI': 31947, 'MonteCarlo': 338, 'TAG-Bot': 7715, 'LAG-Bot': 0}
+
+
+============================================================
+Hand #39
+============================================================
+MonteCarlo posts SB: 50
+TAG-Bot posts BB: 100
+Adaptive-AI dealt: 4♣ Q♠
+MonteCarlo dealt: K♠ 2♣
+TAG-Bot dealt: A♠ 7♦
+Adaptive-AI: FOLD
+MonteCarlo: CALL 50
+TAG-Bot: CHECK
+
+--- Flop: 5♠ 2♠ A♦ ---
+MonteCarlo: BET to 100
+MonteCarlo: BET to 138
+MonteCarlo: CHECK
+TAG-Bot: FOLD
+
+========================================
+SHOWDOWN
+========================================
+Community: 5♠ 2♠ A♦
+
+MonteCarlo wins 338 (others folded)
+
+Chips: {'Adaptive-AI': 31947, 'MonteCarlo': 438, 'TAG-Bot': 7615, 'LAG-Bot': 0}
+
+
+============================================================
+Hand #40
+============================================================
+MonteCarlo posts SB: 50
+TAG-Bot posts BB: 100
+Adaptive-AI dealt: 7♦ 5♠
+MonteCarlo dealt: 3♦ Q♣
+TAG-Bot dealt: 5♥ 2♠
+Adaptive-AI: FOLD
+MonteCarlo: CALL 50
+TAG-Bot: FOLD
+
+========================================
+SHOWDOWN
+========================================
+Community: 
+
+MonteCarlo wins 200 (others folded)
+
+Chips: {'Adaptive-AI': 31947, 'MonteCarlo': 538, 'TAG-Bot': 7515, 'LAG-Bot': 0}
+
+
+============================================================
+Hand #41
+============================================================
+MonteCarlo posts SB: 50
+TAG-Bot posts BB: 100
+Adaptive-AI dealt: 7♠ 2♠
+MonteCarlo dealt: J♠ 3♥
+TAG-Bot dealt: 4♥ 8♦
+Adaptive-AI: FOLD
+MonteCarlo: CALL 50
+TAG-Bot: CHECK
+
+--- Flop: 5♦ 4♦ 3♦ ---
+MonteCarlo: CHECK
+TAG-Bot: CHECK
+
+--- Turn: A♠ ---
+MonteCarlo: CHECK
+TAG-Bot: CHECK
+
+--- River: Q♠ ---
+MonteCarlo: CHECK
+TAG-Bot: CHECK
+
+========================================
+SHOWDOWN
+========================================
+Community: 5♦ 4♦ 3♦ A♠ Q♠
+MonteCarlo: J♠ 3♥ -> 一对 (One Pair)
+TAG-Bot: 4♥ 8♦ -> 一对 (One Pair)
+
+>>> TAG-Bot wins 200 with 一对 (One Pair) <<<
+
+Chips: {'Adaptive-AI': 31947, 'MonteCarlo': 438, 'TAG-Bot': 7615, 'LAG-Bot': 0}
+
+
+============================================================
+Hand #42
+============================================================
+TAG-Bot posts SB: 50
+Adaptive-AI posts BB: 100
+Adaptive-AI dealt: 3♥ 4♥
+MonteCarlo dealt: 7♥ 6♦
+TAG-Bot dealt: J♥ A♠
+Adaptive-AI: CHECK
+MonteCarlo: FOLD
+TAG-Bot: RAISE to 300
+Adaptive-AI: FOLD
+
+========================================
+SHOWDOWN
+========================================
+Community: 
+
+TAG-Bot wins 400 (others folded)
+
+Chips: {'Adaptive-AI': 31847, 'MonteCarlo': 438, 'TAG-Bot': 7715, 'LAG-Bot': 0}
+
+
+============================================================
+Hand #43
+============================================================
+TAG-Bot posts SB: 50
+Adaptive-AI posts BB: 100
+Adaptive-AI dealt: 2♥ K♥
+MonteCarlo dealt: 5♣ 5♥
+TAG-Bot dealt: 7♦ 6♠
+Adaptive-AI: CHECK
+MonteCarlo: FOLD
+TAG-Bot: FOLD
+
+========================================
+SHOWDOWN
+========================================
+Community: 
+
+Adaptive-AI wins 150 (others folded)
+
+Chips: {'Adaptive-AI': 31897, 'MonteCarlo': 438, 'TAG-Bot': 7665, 'LAG-Bot': 0}
+
+
+============================================================
+Hand #44
+============================================================
+TAG-Bot posts SB: 50
+Adaptive-AI posts BB: 100
+Adaptive-AI dealt: 8♠ 5♥
+MonteCarlo dealt: 5♣ 9♣
+TAG-Bot dealt: 6♠ 4♥
+Adaptive-AI: CHECK
+MonteCarlo: FOLD
+TAG-Bot: FOLD
+
+========================================
+SHOWDOWN
+========================================
+Community: 
+
+Adaptive-AI wins 150 (others folded)
+
+Chips: {'Adaptive-AI': 31947, 'MonteCarlo': 438, 'TAG-Bot': 7615, 'LAG-Bot': 0}
+
+
+============================================================
+Hand #45
+============================================================
+TAG-Bot posts SB: 50
+Adaptive-AI posts BB: 100
+Adaptive-AI dealt: Q♠ 8♥
+MonteCarlo dealt: A♦ A♣
+TAG-Bot dealt: 9♠ K♦
+Adaptive-AI: CHECK
+MonteCarlo: CALL 100
+TAG-Bot: RAISE to 300
+Adaptive-AI: FOLD
+MonteCarlo: RAISE to 338
+MonteCarlo: CHECK
+TAG-Bot: RAISE to 538
+MonteCarlo: FOLD
+
+========================================
+SHOWDOWN
+========================================
+Community: 
+
+TAG-Bot wins 976 (others folded)
+
+Chips: {'Adaptive-AI': 31847, 'MonteCarlo': 100, 'TAG-Bot': 8053, 'LAG-Bot': 0}
+
+
+============================================================
+Hand #46
+============================================================
+TAG-Bot posts SB: 50
+Adaptive-AI posts BB: 100
+Adaptive-AI dealt: 3♠ 8♣
+MonteCarlo dealt: Q♣ 4♣
+TAG-Bot dealt: K♣ 8♦
+Adaptive-AI: CHECK
+MonteCarlo: FOLD
+TAG-Bot: CALL 50
+
+--- Flop: 7♣ 3♣ 2♦ ---
+Adaptive-AI: CHECK
+TAG-Bot: CHECK
+
+--- Turn: 8♠ ---
+Adaptive-AI: BET to 172
+Adaptive-AI: CHECK
+TAG-Bot: FOLD
+
+========================================
+SHOWDOWN
+========================================
+Community: 7♣ 3♣ 2♦ 8♠
+
+Adaptive-AI wins 372 (others folded)
+
+Chips: {'Adaptive-AI': 31947, 'MonteCarlo': 100, 'TAG-Bot': 7953, 'LAG-Bot': 0}
+
+
+============================================================
+Hand #47
+============================================================
+TAG-Bot posts SB: 50
+Adaptive-AI posts BB: 100
+Adaptive-AI dealt: 9♠ T♠
+MonteCarlo dealt: Q♠ K♣
+TAG-Bot dealt: 4♠ 6♥
+Adaptive-AI: CHECK
+MonteCarlo: CALL 100
+TAG-Bot: FOLD
+
+--- Flop: 6♦ T♦ 5♠ ---
+
+--- Turn: 8♠ ---
+
+--- River: A♦ ---
+
+========================================
+SHOWDOWN
+========================================
+Community: 6♦ T♦ 5♠ 8♠ A♦
+Adaptive-AI: 9♠ T♠ -> 一对 (One Pair)
+MonteCarlo: Q♠ K♣ -> 高牌 (High Card)
+
+>>> Adaptive-AI wins 250 with 一对 (One Pair) <<<
+
+Chips: {'Adaptive-AI': 32097, 'MonteCarlo': 0, 'TAG-Bot': 7903, 'LAG-Bot': 0}
+
+
+============================================================
+Hand #48
+============================================================
+Adaptive-AI posts SB: 50
+TAG-Bot posts BB: 100
+Adaptive-AI dealt: T♥ K♠
+TAG-Bot dealt: 6♦ 9♥
+Adaptive-AI: CALL 50
+TAG-Bot: CHECK
+
+--- Flop: A♠ Q♠ 2♥ ---
+Adaptive-AI: BET to 100
+Adaptive-AI: CHECK
+TAG-Bot: FOLD
+
+========================================
+SHOWDOWN
+========================================
+Community: A♠ Q♠ 2♥
+
+Adaptive-AI wins 300 (others folded)
+
+Chips: {'Adaptive-AI': 32197, 'MonteCarlo': 0, 'TAG-Bot': 7803, 'LAG-Bot': 0}
+
+
+============================================================
+Hand #49
+============================================================
+Adaptive-AI posts SB: 50
+TAG-Bot posts BB: 100
+Adaptive-AI dealt: 3♠ J♣
+TAG-Bot dealt: 8♦ K♦
+Adaptive-AI: CALL 50
+TAG-Bot: CHECK
+
+--- Flop: T♠ A♦ 9♦ ---
+Adaptive-AI: CHECK
+TAG-Bot: CHECK
+
+--- Turn: 3♥ ---
+Adaptive-AI: BET to 122
+Adaptive-AI: CHECK
+TAG-Bot: FOLD
+
+========================================
+SHOWDOWN
+========================================
+Community: T♠ A♦ 9♦ 3♥
+
+Adaptive-AI wins 322 (others folded)
+
+Chips: {'Adaptive-AI': 32297, 'MonteCarlo': 0, 'TAG-Bot': 7703, 'LAG-Bot': 0}
+
+
+============================================================
+Hand #50
+============================================================
+Adaptive-AI posts SB: 50
+TAG-Bot posts BB: 100
+Adaptive-AI dealt: 3♣ 6♠
+TAG-Bot dealt: T♣ A♥
+Adaptive-AI: FOLD
+
+========================================
+SHOWDOWN
+========================================
+Community: 
+
+TAG-Bot wins 150 (others folded)
+
+Chips: {'Adaptive-AI': 32247, 'MonteCarlo': 0, 'TAG-Bot': 7753, 'LAG-Bot': 0}
+
+
+============================================================
+FINAL STATISTICS
+============================================================
+
+==================================================
+Player: Adaptive-AI
+==================================================
+  Hands Played:     50
+  Hands Won:        19 (38.0%)
+  Total Profit:     +22247
+  Avg Profit/Hand:  +444.9
+  Biggest Pot Won:  28695
+  VPIP:             50.0%
+  PFR:              0.0%
+  Aggression:       3.17
+  WTSD:             0.0%
+  W$SD:             0.0%
+  Actions: F=30 Ch=50 Ca=6 B=16 R=3 AI=0
+
+
+==================================================
+Player: TAG-Bot
+==================================================
+  Hands Played:     50
+  Hands Won:        12 (24.0%)
+  Total Profit:     -2247
+  Avg Profit/Hand:  -44.9
+  Biggest Pot Won:  976
+  VPIP:             56.0%
+  PFR:              14.0%
+  Aggression:       0.47
+  WTSD:             0.0%
+  W$SD:             0.0%
+  Actions: F=35 Ch=40 Ca=19 B=2 R=7 AI=0
+
+
+==================================================
+Player: MonteCarlo
+==================================================
+  Hands Played:     50
+  Hands Won:        10 (20.0%)
+  Total Profit:     -10000
+  Avg Profit/Hand:  -200.0
+  Biggest Pot Won:  4080
+  VPIP:             66.0%
+  PFR:              2.0%
+  Aggression:       0.74
+  WTSD:             0.0%
+  W$SD:             0.0%
+  Actions: F=30 Ch=41 Ca=19 B=10 R=4 AI=0
+
+
+==================================================
+Player: LAG-Bot
+==================================================
+  Hands Played:     50
+  Hands Won:        10 (20.0%)
+  Total Profit:     -10000
+  Avg Profit/Hand:  -200.0
+  Biggest Pot Won:  1944
+  VPIP:             58.0%
+  PFR:              4.0%
+  Aggression:       0.93
+  WTSD:             0.0%
+  W$SD:             0.0%
+  Actions: F=14 Ch=21 Ca=15 B=9 R=5 AI=0
+
+
+======================================================================
+  DEMO 3: Stress Test (200 hands, quiet mode)
+======================================================================
+
+============================================================
+FINAL STATISTICS
+============================================================
+
+==================================================
+Player: Adaptive-AI
+==================================================
+  Hands Played:     200
+  Hands Won:        64 (32.0%)
+  Total Profit:     +26915
+  Avg Profit/Hand:  +134.6
+  Biggest Pot Won:  26999
+  VPIP:             69.5%
+  PFR:              1.0%
+  Aggression:       1.17
+  WTSD:             0.0%
+  W$SD:             0.0%
+  Actions: F=117 Ch=224 Ca=64 B=68 R=7 AI=0
+
+
+==================================================
+Player: MonteCarlo
+==================================================
+  Hands Played:     200
+  Hands Won:        91 (45.5%)
+  Total Profit:     -6915
+  Avg Profit/Hand:  -34.6
+  Biggest Pot Won:  18176
+  VPIP:             118.0%
+  PFR:              8.0%
+  Aggression:       1.00
+  WTSD:             0.0%
+  W$SD:             0.0%
+  Actions: F=78 Ch=275 Ca=118 B=81 R=37 AI=0
+
+
+==================================================
+Player: TAG-Bot
+==================================================
+  Hands Played:     200
+  Hands Won:        40 (20.0%)
+  Total Profit:     -10000
+  Avg Profit/Hand:  -50.0
+  Biggest Pot Won:  9046
+  VPIP:             55.0%
+  PFR:              10.5%
+  Aggression:       1.04
+  WTSD:             0.0%
+  W$SD:             0.0%
+  Actions: F=110 Ch=226 Ca=54 B=29 R=27 AI=0
+
+
+==================================================
+Player: LAG-Bot
+==================================================
+  Hands Played:     200
+  Hands Won:        6 (3.0%)
+  Total Profit:     -10000
+  Avg Profit/Hand:  -50.0
+  Biggest Pot Won:  1856
+  VPIP:             11.5%
+  PFR:              2.0%
+  Aggression:       0.64
+  WTSD:             0.0%
+  W$SD:             0.0%
+  Actions: F=9 Ch=21 Ca=14 B=3 R=6 AI=0
+
+
+======================================================================
+  ALL DEMOS COMPLETED SUCCESSFULLY!
+======================================================================

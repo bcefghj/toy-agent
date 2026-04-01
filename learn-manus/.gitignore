@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# 环境变量（包含敏感API Key）
+.env
+*.env
+
+# 虚拟环境
+venv/
+.venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# 工作目录输出（不需要提交AI生成的文件）
+projects/mini-manus/workspace/
+
+# 日志
+*.log

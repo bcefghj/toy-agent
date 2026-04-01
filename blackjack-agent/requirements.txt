@@ -1,0 +1,2 @@
+# Blackjack Agent - 无外部依赖，纯Python标准库实现
+# Python >= 3.8

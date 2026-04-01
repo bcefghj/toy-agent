@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "guandan-agent"
+version = "1.0.0"
+description = "掼蛋(Guandan)智能扑克牌AI Agent - 完整的游戏引擎和AI决策系统"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.8"
+authors = [
+    {name = "bcefghj", email = "bcefghj@163.com"},
+]
+keywords = ["guandan", "card-game", "ai", "agent", "poker", "掼蛋"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Education",
+    "Topic :: Games/Entertainment",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+
+[project.urls]
+Homepage = "https://github.com/bcefghj/guandan-agent"
+Repository = "https://github.com/bcefghj/guandan-agent"
+Issues = "https://github.com/bcefghj/guandan-agent/issues"
+
+[tool.setuptools.packages.find]
+include = ["guandan*"]
